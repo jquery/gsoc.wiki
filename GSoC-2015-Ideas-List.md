@@ -235,4 +235,4 @@ Knowledge Prerequisite: JavaScript
 
 Mailing list or IRC channel: #jquery-content on Freenode
 
-Mentor, with backup: Anne-Gaelle Colom, Arthur Verschaeve
+Mentor, with backup: Anne-Gaelle Colom, Alexander Schmitz
