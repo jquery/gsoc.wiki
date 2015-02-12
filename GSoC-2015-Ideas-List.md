@@ -1,9 +1,6 @@
-This is the jQuery Foundation's ideas list for Google Summer of Code 2015. If you're an interested student, [this brief guide](http://www.di.ens.fr/~baghdadi/TXT_blog/5_advices_to_get_your_proposal_accepted.lyx.html) might help. Or [this more recent, not-so-brief one](http://danielpocock.com/getting-selected-for-google-summer-of-code-2015).
+This is the jQuery Foundation's ideas list for Google Summer of Code 2015.
 
-*Table of Contents*
-
-* Ideas
-* Proposal template
+If you're an interested student, [this brief guide](http://www.di.ens.fr/~baghdadi/TXT_blog/5_advices_to_get_your_proposal_accepted.lyx.html) might help. Or [this more recent, not-so-brief one](http://danielpocock.com/getting-selected-for-google-summer-of-code-2015). For general guidelines to contributing to jQuery Foundation projects, visit our [Contribute to jQuery](http://contribute.jquery.org/) site.
 
 # Ideas
 
