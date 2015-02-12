@@ -1,3 +1,13 @@
+*Table of Contents*
+
+* Proposal template
+* jQuery UI
+  * interactions rewrite
+  * new demo system
+  * ...
+* QUnit
+* ...
+
 ## Proposal template
 
 ## [project]
@@ -6,11 +16,13 @@ Brief explanation:
 
 Expected results:
 
-Knowledge Prerequisite:
+Knowledge prerequisite:
+
+Skill level: (novice, medium, high)
 
 Mailing list or IRC channel: 
 
-Mentor, with backup:
+Mentors:
 
 When adding an idea to this section, please try to include the following data:
 * if the application is not widely known, a description of what it does and where its code lives
@@ -27,13 +39,15 @@ When adding an idea to this section, please try to include the following data:
 
 Brief explanation: Since touch events were first introduced, jQuery UI users wanted to use interactions, like draggable or sortable, on touch screens. Due to patent and design issues around touch events, jQuery UI never directly supported those. In 2014, the jQuery Foundation adopted the PointerEvents Polyfill (PEP), sending a strong signal in support for PointerEvents. The next step is to update our interactions to use PointerEvents directly, while using PEP to provide the necessary support. There are also plans for improving the APIs of all interactions, making them simpler and more flexible. The [wiki page for interactions](http://wiki.jqueryui.com/w/page/50166448/Interaction) has more details.
 
-Expected results: Tackle one of the several tasks available here: Update the interactions branch to use only PointerEvents (instead of mouse/touch/pointer), while loading PEP. Help improving PEP itself, e.g. to extend support to IE8. Implement the draggable API redesign. Help redesign the other interactions, along with their implementation.
+Expected results: Tackle one of the several tasks available here: Update the interactions branch to use only Pointer Events (instead of mouse/touch/pointer), while loading PEP. Help improving PEP itself, e.g. to extend support to IE8. Implement the draggable API redesign. Help redesign the other interactions, along with their implementation.
 
-Knowledge Prerequisite: JavaScript
+Knowledge prerequisite: JavaScript (DOM events), unit testing
 
-Mailing list or IRC channel: #jqueryui-dev on Freenode
+Skill level: medium to high
 
-Mentor, with backup: Jörn Zaefferer, Alexander Schmitz
+IRC channel: #jqueryui-dev on Freenode
+
+Mentors: Jörn Zaefferer, Alexander Schmitz
 
 
 ## [jQuery UI](http://jqueryui.com/) - new demo system
@@ -42,11 +56,13 @@ Brief explanation: Demonstrating how to use the widgets, interactions and effect
 
 Expected results: A new information architecture to organize and browse our demos, between real-world demos and technical demos that show each aspect of a widget's API. Or the implemented `jsbin.com` integration. The latter should be reusable for other projects inside (jQuery Mobile, Chassis) and outside of the jQuery Foundation.
 
-Knowledge Prerequisite: JavaScript
+Knowledge prerequisite: JavaScript, HTML, CSS, some experience with information architecture will help
 
-Mailing list or IRC channel: #jqueryui-dev on Freenode
+Skill level: novice to medium
 
-Mentor, with backup: Jörn Zaefferer, Alexander Schmitz
+IRC channel: #jqueryui-dev on Freenode
+
+Mentors: Jörn Zaefferer, Alexander Schmitz
 
 
 ## [jQuery UI](http://jqueryui.com/) - slider rewrite
@@ -55,11 +71,13 @@ Brief explanation: The jQuery UI slider widget has accumulated a lot of technica
 
 Expected results: Come up with a proposal for a new API, involving just one widget as now, or multiple as suggested above. Start implementing that new API, addressing existing bugs and making sure it can also be used in jQuery Mobile.
 
-Knowledge Prerequisite: JavaScript
+Knowledge prerequisite: JavaScript (DOM APIs, jQuery), HTML, CSS, unit testing, basic understanding of ARIA will help
 
-Mailing list or IRC channel: #jqueryui-dev on Freenode
+Skill level: medium to high
 
-Mentor, with backup: Jörn Zaefferer, Alexander Schmitz
+IRC channel: #jqueryui-dev on Freenode
+
+Mentors: Jörn Zaefferer, Alexander Schmitz
 
 
 ## [QUnit](http://qunitjs.com/) - Better diff output
@@ -68,12 +86,13 @@ Brief explanation: QUnit's HTML reporter (the user interface in the browser) can
 
 Expected results: A new release of QUnit which includes one or more improvements to QUnit's diff implementation.
 
-Knowledge Prerequisite: JavaScript
+Knowledge prerequisite: JavaScript, HTML, unit testing
 
-Mailing list or IRC channel: #jquery-dev on Freenode
+Skill level: novice to medium
 
-Mentor, with backup: Jörn Zaefferer, Leonardo Balter
+IRC channel: #jquery-dev on Freenode
 
+Mentors: Jörn Zaefferer, Leonardo Balter
 
 ## [QUnit](http://qunitjs.com/) - Standard reporter interface
 
@@ -81,12 +100,13 @@ Brief explanation: We want to provide a reporter interface that we can share wit
 
 Expected results: A js-reporter specification with enough detail to be implemented by QUnit and at least one other framework, along with at least pull requests to use that interface in integration tools.
 
-Knowledge Prerequisite: JavaScript
+Knowledge prerequisite: JavaScript, unit testing
 
-Mailing list or IRC channel: #jquery-dev on Freenode
+Skill level: medium
 
-Mentor, with backup: Jörn Zaefferer, James M. Greene
+IRC channel: #jquery-dev on Freenode
 
+Mentors: Jörn Zaefferer, James M. Greene
 
 ## [QUnit](http://qunitjs.com/) - Support for nested suites
 
@@ -94,11 +114,13 @@ Brief explanation: QUnit currently only supports flat hierachies for specifying 
 
 Expected results: Progress on the API discussion and improvements to the [existing prototype implementation](https://github.com/jquery/qunit/pull/670), preferably finishing the feature and documenting it.
 
-Knowledge Prerequisite: JavaScript
+Knowledge prerequisite: JavaScript, unit testing
 
-Mailing list or IRC channel: #jquery-dev on Freenode
+Skill level: medium
 
-Mentor, with backup: Jörn Zaefferer, James M. Greene
+IRC channel: #jquery-dev on Freenode
+
+Mentors: Jörn Zaefferer, James M. Greene
 
 
 ## [scijs](https://github.com/scijs)
@@ -107,11 +129,14 @@ Brief explanation: Building a collection of high-performance numerical computing
 
 Expected results: To have a lean library of general-interest numerical computing functions to be used inside the Browser which can be used in areas such as statistics, data visualisation, image and audio processing. In particular, algorithms of the library will prove useful in improving speed of front-end displays, e.g. responsive interfaces and allowing novel web applications. The project hopes to advance the web by building a bridge between front-end development and the scientific community.
 
-Knowledge Prerequisite: JavaScript, C/C++
+Knowledge prerequisite: JavaScript, C, C++
 
-Mailing list or IRC channel: #scijs on Freenode
+Skill level: medium
+
+IRC channel: #scijs on Freenode
 
 Mentor: Mikola Lysenko
+
 
 ## [Chassis](https://github.com/jquery/css-chassis) - Create a theme for a CMS that implements Chassis
 
@@ -119,11 +144,13 @@ Brief explanation: In order to help expedite adoption of Chassis, we would like 
 
 Expected results: A new base theme for either Drupal or Wordpress that is ready for use.
 
-Knowledge Prerequisite: CSS, HTML, Javascript, PHP
+Knowledge prerequisite: CSS, HTML, JavaScript, PHP
 
-Mailing list or IRC channel: #css-chassis on Freenode
+Skill level: medium to high
 
-Mentor, with backup: Sarah Frisk, Alexander Schmitz
+IRC channel: #css-chassis on Freenode
+
+Mentors: Sarah Frisk, Alexander Schmitz
 
 ## [Chassis](https://github.com/jquery/css-chassis) - Styling Components for JS Libraries
 
@@ -131,63 +158,70 @@ Brief explanation: Help style components for use of Javascript libraries. This i
 
 Expected results: Styled commonly used components, preferably with an example of it working with a major JS framework (jQuery mobile, jQuery UI, Angular, Ember, etc) 
 
-Knowledge Prerequisite: CSS, HTML, Javascript
+Knowledge prerequisite: CSS, HTML, JavaScript
 
-Mailing list or IRC channel: #css-chassis on Freenode
+Skill level: novice to medium
 
-Mentor, with backup: Sarah Frisk, Alexander Schmitz
+IRC channel: #css-chassis on Freenode
+
+Mentors: Sarah Frisk, Alexander Schmitz
 
 ## [Chassis](https://github.com/jquery/css-chassis) - Create a Pattern Library of Chassis components
 
-Issue: https://github.com/jquery/css-chassis/issues/11
-
-Brief explanation: Create a pattern library of all components for Chassis (including form elements, typography, and the css components for JS frameworks) all on one page.
+Brief explanation: Create a pattern library of all components for Chassis (including form elements, typography, and the css components for JS frameworks) all on one page. More details in the [issue tracker](https://github.com/jquery/css-chassis/issues/11).
 
 Expected results: An organized, searchable page (or set of pages), of the Chassis components.
 
-Knowledge Prerequisite: CSS, HTML, Javascript
+Knowledge prerequisite: CSS, HTML, JavaScript
 
-Mailing list or IRC channel: #css-chassis on Freenode
+Skill level: medium
 
-Mentor, with backup: Sarah Frisk, Alexander Schmitz
+IRC channel: #css-chassis on Freenode
+
+Mentors: Sarah Frisk, Alexander Schmitz
 
 ## [Chassis](https://github.com/jquery/css-chassis) - Create a theme roller for Chassis 
 
-Issue: https://github.com/jquery/css-chassis/issues/20
+Brief explanation: Create a theme roller for Chassis, that is to replace the theme roller for both jQuery Mobile and jQuery UI. For an example of what we mean by "theme roller" see: http://themeroller.jquerymobile.com More details on the [issue tracker](https://github.com/jquery/css-chassis/issues/20).
 
-Brief explanation: Create a theme roller for Chassis, that is to replace the theme roller for both jQuery Mobile and jQuery UI. For an example of what we mean by "theme roller" see: http://themeroller.jquerymobile.com
+Expected results: A theme roller for Chassis that allows you to customize existing Chassis components utilizing the existing SCSS variables.
 
-Expected results: A theme roller for Chassis that allows you to customize existing Chassis components utilizing the existing scss variables.
+Knowledge prerequisite: CSS, SCSS, HTML, JavaScript, PHP/node.js
 
-Knowledge Prerequisite: CSS/SCSS, HTML, Javascript, PHP(?)
+Skill level: high
 
-Mailing list or IRC channel: #css-chassis on Freenode
+IRC channel: #css-chassis on Freenode
 
-Mentor, with backup: Sarah Frisk, Alexander Schmitz
+Mentors: Sarah Frisk, Alexander Schmitz
 
 ## [Chassis](https://github.com/jquery/css-chassis) - Work on the Chassis website, adding demos, tutorials, and API documentation
 
-Brief explanation: Since Chassis is looking to not only set standards for CSS, but also be compatible with multiple JS frameworks, we need documentation, demos, and tutorials.  
+Brief explanation: Since Chassis is looking to not only set standards for CSS, but also be compatible with multiple JS frameworks. For that we need documentation, demos, and tutorials.  
 
-Expected results: Documentation on existing Chassis components, including examples of how to use them with different Javascript frameworks.
+Expected results: Documentation on existing Chassis components, including examples of how to use them with different JavaScript frameworks.
 
-Knowledge Prerequisite: CSS/SCSS, HTML, Javascript
+Knowledge prerequisite: CSS, SCSS, HTML, JavaScript
 
-Mailing list or IRC channel: #css-chassis on Freenode
+Skill level: medium
 
-Mentor, with backup: Sarah Frisk, Alexander Schmitz
+IRC channel: #css-chassis on Freenode
 
-## [Chassis](https://github.com/jquery/css-chassis) - Themes: Using the base classes for form elements/typography/components, come up with different implementation. 
+Mentors: Sarah Frisk, Alexander Schmitz
+
+## [Chassis](https://github.com/jquery/css-chassis) - Themes: Using the base classes for form elements/typography/components, come up with different implementations 
 
 Brief explanation: Create multiple themes using the Chassis framework using the existing base classes.
 
 Expected results: At least one complete alternative theme for Chassis.
 
-Knowledge Prerequisite: CSS/SCSS, HTML, Javascript, Design abilities
+Knowledge prerequisite: CSS, SCSS, HTML, JavaScript, visual design
 
-Mailing list or IRC channel: #css-chassis on Freenode
+Skill level: medium
 
-Mentor, with backup: Sarah Frisk, Alexander Schmitz
+IRC channel: #css-chassis on Freenode
+
+Mentors: Sarah Frisk, Alexander Schmitz
+
 
 ## [jQuery Mobile](http://jquerymobile.com) - Upgrade and cleanup test suite
 
@@ -195,35 +229,42 @@ Brief explanation: In order to ensure maximum test coverage, on all supported pl
 
 Expected results: A new test suite using the 2.0 QUnit API and passing on all supported devices via BrowserStack.
 
-Knowledge Prerequisite: HTML, Javascript, CSS
+Knowledge prerequisite: HTML, JavaScript, CSS, unit testing
 
-Mailing list or IRC channel: #jqueryui-dev
+Skill level: medium to high
 
-Mentor, with backup: Alexander Schmitz, Sarah Frisk
+IRC channel: #jqueryui-dev
+
+Mentors: Alexander Schmitz, Sarah Frisk
 
 ## [jQuery Mobile](http://jquerymobile.com) - Switch library to use pointerevents
 
-Brief explanation: Currently the library abstracts mouse and touch events, with a plugin named vmouse. There is no direct support for PointerEvents. Implement pointer events throughout the library, to replace the vmouse plugin, and add [PEP (PointerEvents Polyfill)](https://github.com/jquery/pep/) to provide cross-browser coverage. 
+Brief explanation: Currently the library abstracts mouse and touch events, with a plugin named vmouse. There is no direct support for Pointer Events. Implement Pointer Events throughout the library, to replace the vmouse plugin, and add [PEP (PointerEvents Polyfill)](https://github.com/jquery/pep/) to provide cross-browser coverage. 
 
-Expected results: Update the library to use pointer events and PEP.
+Expected results: Update the library to use Pointer Events and PEP.
 
-Knowledge Prerequisite: Javascript
+Knowledge prerequisite: JavaScript (DOM events)
 
-Mailing list or IRC channel: #jqueryui-dev
+Skill level: medium to high
 
-Mentor, with backup: Alexander Schmitz, Sarah Frisk
+IRC channel: #jqueryui-dev
 
-## [jQuery Mobile](http://jquerymobile.com) - Prototype Javascript transition module
+Mentors: Alexander Schmitz, Sarah Frisk
+
+## [jQuery Mobile](http://jquerymobile.com) - Prototype JavaScript transition module
 
 Brief explanation: Currently the library uses CSS transitions and animations. These have been found to be a less than ideal solution, compared to JavaScript based animations, for the libraries needs. Prototype a new transition module using JavaScript based animations, based on jQuery's animation module.
 
 Expected results: A new JavaScript based transition module.
 
-Knowledge Prerequisite: Javascript, CSS, HTML
+Knowledge prerequisite: JavaScript (timers, animations), CSS, HTML, basic understanding of performance testing
 
-Mailing list or IRC channel: #jqueryui-dev
+Skill level: medium to high
 
-Mentor, with backup: Alexander Schmitz, Sarah Frisk
+IRC channel: #jqueryui-dev
+
+Mentors: Alexander Schmitz, Sarah Frisk
+
 
 ## [jQuery Learning Center](http://learn.jquery.com/) - Interactive tutorials for learn and other sites
 
@@ -231,8 +272,10 @@ Brief explanation: We would like to develop a framework for the development and 
 
 Expected results: A new information architecture to create, organize and interact with our tutorials. 
 
-Knowledge Prerequisite: JavaScript
+Knowledge Prerequisite: JavaScript, HTML, CSS, basic understanding of information architecture
 
-Mailing list or IRC channel: #jquery-content on Freenode
+Skill level: medium to high
 
-Mentor, with backup: Anne-Gaelle Colom, Alexander Schmitz
+IRC channel: #jquery-content on Freenode
+
+Mentors: Anne-Gaelle Colom, Alexander Schmitz
