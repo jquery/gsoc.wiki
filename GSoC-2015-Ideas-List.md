@@ -1,3 +1,5 @@
+This is the jQuery Foundation's ideas list for Google Summer of Code 2015.
+
 *Table of Contents*
 
 * Proposal template
