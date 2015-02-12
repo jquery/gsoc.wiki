@@ -282,7 +282,7 @@ Mentors: Anne-Gaelle Colom, Alexander Schmitz
 
 ## [jQuery Core](http://jquery.com/) - better testing infrastructure
 
-Brief explanation: The jQuery test suite currently depends on [TestSwarm](https://github.com/jquery/testswarm) in order to automatically run tests in all supported browsers, after they're committed to master. That means contributors and reviewers have to run those tests manually, to make sure proposed changes are good.
+Brief explanation: The jQuery test suite currently depends on [TestSwarm](https://github.com/jquery/testswarm) in order to automatically run tests in all supported browsers, after changes are pushed to specific branches. That means contributors and reviewers have to run those tests manually, to make sure proposed changes are good.
 
 We would like to create the environment that would allow those tests to run in all supported browsers (through [karma](http://karma-runner.github.io/0.12/index.html) or [browserstack-runner](https://github.com/browserstack/browserstack-runner)) by typing single command on the user system, without setting up the complicated TestSwarm server.
 
