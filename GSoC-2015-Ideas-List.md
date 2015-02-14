@@ -251,6 +251,20 @@ IRC channel: #jquery-content on Freenode
 
 Mentors: Anne-Gaelle Colom, Alexander Schmitz
 
+## [jQuery Content](https://github.com/jquery/content) - Tracking of jQuery Issues on GitHub
+
+Brief explanation: We would like to develop a system that tracks jQuery issues on GitHub, which would enable us to see how many issues and how many PRs are open and closed over time as well as their average age and age range. We would also like to have tracking per team (each repo falls under the responsibility of a team), and who opened and closed PRs and issues. More details can be found on the [content issue](https://github.com/jquery/content/issues/4)
+
+Expected results: A visual tool to track the jQuery issues and PRs over time 
+
+Knowledge Prerequisite: JavaScript, HTML, CSS, basic understanding of information architecture
+
+Skill level: medium to high
+
+IRC channel: #jquery-content on Freenode
+
+Mentors: Anne-Gaelle Colom, Alexander Schmitz
+
 ## [jQuery Core](http://jquery.com/) - better testing infrastructure
 
 Brief explanation: The jQuery test suite currently depends on [TestSwarm](https://github.com/jquery/testswarm) in order to automatically run tests in all supported browsers, after changes are pushed to specific branches. That means contributors and reviewers have to run those tests manually, to make sure proposed changes are good.
