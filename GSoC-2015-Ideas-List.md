@@ -4,22 +4,7 @@ If you're an interested student, [this brief guide](http://www.di.ens.fr/~baghda
 
 # Ideas
 
-These should be sorted by required skill level, easiest on top.
-
-## [jQuery UI](http://jqueryui.com/) - interactions rewrite
-
-Brief explanation: Since touch events were first introduced, jQuery UI users wanted to use interactions, like draggable or sortable, on touch screens. Due to patent and design issues around touch events, jQuery UI never directly supported those. In 2014, the jQuery Foundation adopted the PointerEvents Polyfill (PEP), sending a strong signal in support for PointerEvents. The next step is to update our interactions to use PointerEvents directly, while using PEP to provide the necessary support. There are also plans for improving the APIs of all interactions, making them simpler and more flexible. The [wiki page for interactions](http://wiki.jqueryui.com/w/page/50166448/Interaction) has more details.
-
-Expected results: Tackle one of the several tasks available here: Update the interactions branch to use only Pointer Events (instead of mouse/touch/pointer), while loading PEP. Help improving PEP itself, e.g. to extend support to IE8. Implement the draggable API redesign. Help redesign the other interactions, along with their implementation.
-
-Knowledge prerequisite: JavaScript (DOM events), unit testing
-
-Skill level: medium to high
-
-IRC channel: #jqueryui-dev on Freenode
-
-Mentors: Jörn Zaefferer, Alexander Schmitz
-
+These are grouped by project, then sorted by required skill level.
 
 ## [jQuery UI](http://jqueryui.com/) - new demo system
 
@@ -35,6 +20,19 @@ IRC channel: #jqueryui-dev on Freenode
 
 Mentors: Jörn Zaefferer, Alexander Schmitz
 
+## [jQuery UI](http://jqueryui.com/) - interactions rewrite
+
+Brief explanation: Since touch events were first introduced, jQuery UI users wanted to use interactions, like draggable or sortable, on touch screens. Due to patent and design issues around touch events, jQuery UI never directly supported those. In 2014, the jQuery Foundation adopted the PointerEvents Polyfill (PEP), sending a strong signal in support for PointerEvents. The next step is to update our interactions to use PointerEvents directly, while using PEP to provide the necessary support. There are also plans for improving the APIs of all interactions, making them simpler and more flexible. The [wiki page for interactions](http://wiki.jqueryui.com/w/page/50166448/Interaction) has more details.
+
+Expected results: Tackle one of the several tasks available here: Update the interactions branch to use only Pointer Events (instead of mouse/touch/pointer), while loading PEP. Help improving PEP itself, e.g. to extend support to IE8. Implement the draggable API redesign. Help redesign the other interactions, along with their implementation.
+
+Knowledge prerequisite: JavaScript (DOM events), unit testing
+
+Skill level: medium to high
+
+IRC channel: #jqueryui-dev on Freenode
+
+Mentors: Jörn Zaefferer, Alexander Schmitz
 
 ## [jQuery UI](http://jqueryui.com/) - slider rewrite
 
@@ -163,21 +161,6 @@ IRC channel: #scijs on Freenode
 
 Mentor: Mikola Lysenko, Alexander Schmitz
 
-
-## [Chassis](https://github.com/jquery/css-chassis) - Create a theme for a CMS that implements Chassis
-
-Brief explanation: In order to help expedite adoption of Chassis, we would like to have a few base themes for some major open source Content Management Systems that implement Chassis. This year we are hoping to target both Wordpress and Drupal.
-
-Expected results: A new base theme for either Drupal or Wordpress that is ready for use.
-
-Knowledge prerequisite: CSS, HTML, JavaScript, PHP
-
-Skill level: medium to high
-
-IRC channel: #css-chassis on Freenode
-
-Mentors: Sarah Frisk, Alexander Schmitz
-
 ## [Chassis](https://github.com/jquery/css-chassis) - Styling Components for JS Libraries
 
 Brief explanation: One of the goals of Chassis is to provide base styles that can be shared across many JavaScript libraries. Some library-specific layer may be necessary, so we want to explore this topic actively for some libraries. This should include tabs, menus, modal windows, etc.
@@ -201,20 +184,6 @@ Expected results: An organized, searchable page (or set of pages), of the Chassi
 Knowledge prerequisite: CSS, HTML, JavaScript
 
 Skill level: medium
-
-IRC channel: #css-chassis on Freenode
-
-Mentors: Sarah Frisk, Alexander Schmitz
-
-## [Chassis](https://github.com/jquery/css-chassis) - Create a theme roller for Chassis
-
-Brief explanation: Create a theme roller for Chassis, that is to replace the theme roller for both jQuery Mobile and jQuery UI. For an example of what we mean by "theme roller" see: http://themeroller.jquerymobile.com More details on the [issue tracker](https://github.com/jquery/css-chassis/issues/20).
-
-Expected results: A theme roller for Chassis that allows you to customize existing Chassis components utilizing the existing SCSS variables.
-
-Knowledge prerequisite: CSS, SCSS, HTML, JavaScript, PHP/node.js
-
-Skill level: high
 
 IRC channel: #css-chassis on Freenode
 
@@ -248,6 +217,33 @@ IRC channel: #css-chassis on Freenode
 
 Mentors: Sarah Frisk, Alexander Schmitz
 
+## [Chassis](https://github.com/jquery/css-chassis) - Create a theme for a CMS that implements Chassis
+
+Brief explanation: In order to help expedite adoption of Chassis, we would like to have a few base themes for some major open source Content Management Systems that implement Chassis. This year we are hoping to target both Wordpress and Drupal.
+
+Expected results: A new base theme for either Drupal or Wordpress that is ready for use.
+
+Knowledge prerequisite: CSS, HTML, JavaScript, PHP
+
+Skill level: medium to high
+
+IRC channel: #css-chassis on Freenode
+
+Mentors: Sarah Frisk, Alexander Schmitz
+
+## [Chassis](https://github.com/jquery/css-chassis) - Create a theme roller for Chassis
+
+Brief explanation: Create a theme roller for Chassis, that is to replace the theme roller for both jQuery Mobile and jQuery UI. For an example of what we mean by "theme roller" see: http://themeroller.jquerymobile.com More details on the [issue tracker](https://github.com/jquery/css-chassis/issues/20).
+
+Expected results: A theme roller for Chassis that allows you to customize existing Chassis components utilizing the existing SCSS variables.
+
+Knowledge prerequisite: CSS, SCSS, HTML, JavaScript, PHP/node.js
+
+Skill level: high
+
+IRC channel: #css-chassis on Freenode
+
+Mentors: Sarah Frisk, Alexander Schmitz
 
 ## [jQuery Mobile](http://jquerymobile.com) - Upgrade and cleanup test suite
 
@@ -290,7 +286,6 @@ Skill level: medium to high
 IRC channel: #jqueryui-dev
 
 Mentors: Alexander Schmitz, Sarah Frisk
-
 
 ## [jQuery Learning Center](http://learn.jquery.com/) - Interactive tutorials for learn and other sites
 
