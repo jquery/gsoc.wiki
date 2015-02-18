@@ -135,11 +135,11 @@ IRC channel: #globalize on Freenode
 
 Mentor: Rafael Xavier, Jörn Zaefferer
 
-## [Globalize](https://github.com/jquery/globalize/) - Use native ECMA-402 implementation
+## [Globalize](https://github.com/jquery/globalize/) - Use native Ecma-402 implementation
 
-Brief explanation: Globalize doesn't use native ECMA-402 yet, which could potentially improve date and number formatting performance. We need to investigate the compatability between Globalize and ECMA-402 and options for optionally using it. [Globalize issue #399](https://github.com/jquery/globalize/issues/399) has more details.
+Brief explanation: Globalize doesn't use native Ecma-402 yet, which could potentially improve date and number formatting performance. We need to investigate the compatability between Globalize and Ecma-402, the support for it in browsers and elsewhere (nodejs), the locale coverage, etc. [Globalize issue #399](https://github.com/jquery/globalize/issues/399) has more details.
 
-Expected results: Figure out whether native ECMA-402 could be used reliably to improve Globalize's performance. In case it does, architect and implement a solution.
+Expected results: Figure out whether native Ecma-402 could be used reliably to improve Globalize's performance. In case it does, architect and implement a solution.
 
 Knowledge prerequisite: JavaScript
 
@@ -340,7 +340,9 @@ Mentors: Oleg Gaidarenko, Jörn Zaefferer
 
 --
 
-# Proposal template
+# Blue Sky proposals
+
+We invite students to propose their own ideas. These need to fit into the scope of an existing [jQuery Foundation project](https://jquery.org/projects/). If you're not sure if something fits or not, [find us on IRC](http://irc.jquery.org/) and we can discuss your idea. When you have something to propose, use the following template.
 
 ## [project]
 
