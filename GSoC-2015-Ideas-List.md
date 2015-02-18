@@ -180,9 +180,9 @@ Mentors: Sarah Frisk, Alexander Schmitz
 
 ## [Chassis](https://github.com/jquery/css-chassis) - Styling Components for JS Libraries
 
-Brief explanation: Help style components for use of Javascript libraries. This includes tabs, menus, modal windows, etc.
+Brief explanation: One of the goals of Chassis is to provide base styles that can be shared across many JavaScript libraries. Some library-specific layer may be necessary, so we want to explore this topic actively for some libraries. This should include tabs, menus, modal windows, etc.
 
-Expected results: Styled commonly used components, preferably with an example of it working with a major JS framework (jQuery mobile, jQuery UI, Angular, Ember, etc)
+Expected results: Styled commonly used components, preferably with an example of it working with a major JS framework (jQuery Mobile, jQuery UI, Angular, Ember, etc)
 
 Knowledge prerequisite: CSS, HTML, JavaScript
 
@@ -194,9 +194,9 @@ Mentors: Sarah Frisk, Alexander Schmitz
 
 ## [Chassis](https://github.com/jquery/css-chassis) - Create a Pattern Library of Chassis components
 
-Brief explanation: Create a pattern library of all components for Chassis (including form elements, typography, and the css components for JS frameworks) all on one page. More details in the [issue tracker](https://github.com/jquery/css-chassis/issues/11).
+Brief explanation: Create a pattern library of all components for Chassis (including form elements, typography, and the CSS components for JS frameworks) all on one page. This will help for developing and testing the library, and can provide a quick overview for users. It might be possible to generate this page from inline documentation, using tools like hologram or StyleDocco. More details in the [issue tracker](https://github.com/jquery/css-chassis/issues/11).
 
-Expected results: An organized, searchable page (or set of pages), of the Chassis components.
+Expected results: An organized, searchable page (or set of pages), of the Chassis components, potentially generated from inline documentation.
 
 Knowledge prerequisite: CSS, HTML, JavaScript
 
