@@ -93,6 +93,61 @@ IRC channel: #jquery-dev on Freenode
 
 Mentors: Jörn Zaefferer, James M. Greene
 
+## [Globalize](https://github.com/jquery/globalize/) - Non-gregorian calendars
+
+Brief explanation: Globalize is an i18n library that supports formatting and parsing dates. Currently, gregorian is the only supported calendar. Although gregorian is internationally the most widely used calendar, there are other ones. Since we believe in the accessible web, we want to support them as well. [globalize issue #320](https://github.com/jquery/globalize/issues/320) has more details.
+
+Expected results: Formatting and parsing dates for locales that use non-gregorian calendars.
+
+Knowledge prerequisite: JavaScript, Mathematics (basic algebra), some experience with i18n will help.
+
+Skill level: novice to medium.
+
+IRC channel: #globalize on Freenode.
+
+Mentor: Rafael Xavier.
+
+## [Globalize](https://github.com/jquery/globalize/) - Runtime code (smaller and quicker) for production
+
+Brief explanation: Suppose we need a plural function for English, i.e., we need a function that given a number, outputs its plural form. So, in order to get that we need the English plural rules (from CLDR) and the library code to parse that rules in order to generate a simple function like this `function( count ){ return count == 1 ? "one" : "other"; }`. In the end, this tiny thing is what matters. What if we could precompile that at build time and get it deployed to the production bundle? [globalize issue #398](https://github.com/jquery/globalize/issues/398) has more details.
+
+Expected results: Generate runtime code for production environment. The runtime code should be smaller and runs faster than the full library.
+
+Knowledge prerequisite: JavaScript.
+
+Skill level: medium.
+
+IRC channel: #globalize on Freenode.
+
+Mentor: Rafael Xavier.
+
+## [Globalize](https://github.com/jquery/globalize/) - Performance tests
+
+Brief explanation: Globalize's new features and bug fixes are implemented incrementally one at a time. Such change is reviewed before it gets merged onto the master code. Part of the review process is making sure the change adds no regression bugs, doesn't add excessive byte codes to the library, and doesn't harm performance. The first is checked automatically via our unit and functional tests. The second is assisted with a command line task that summarizes the gzipped bytes difference between two or more branches of interest. The third one is what we're looking for. We're interested in comparing how fixes or changes affect the systemic performance of the library. [globalize issue #397](https://github.com/jquery/globalize/issues/397) has more details.
+
+Expected results: Create a performance test suite for Globalize. Compare performance metrics (benchmark) between two different branches.
+
+Knowledge prerequisite: JavaScript, Node.js, Mathematics, some experience with performance testing will help.
+
+Skill level: medium to high.
+
+IRC channel: #globalize on Freenode.
+
+Mentor: Rafael Xavier.
+
+## [Globalize](https://github.com/jquery/globalize/) - Use native Ecma-402 for improved performance
+
+Brief explanation: Globalize doesn't use native Ecma-402 yet, which could potentially improve date and number formatting performance. Can we use it? [globalize issue #399](https://github.com/jquery/globalize/issues/399) has more details.
+
+Expected results: Figure out whether native Ecma-402 (Intl) could be used reliably to improve Globalize's performance. In case it does, architect and implement a solution.
+
+Knowledge prerequisite: JavaScript.
+
+Skill level: high.
+
+IRC channel: #globalize on Freenode.
+
+Mentor: Rafael Xavier.
 
 ## [scijs](https://github.com/scijs)
 
