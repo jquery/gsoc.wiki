@@ -95,59 +95,59 @@ Mentors: Jörn Zaefferer, James M. Greene
 
 ## [Globalize](https://github.com/jquery/globalize/) - Non-gregorian calendars
 
-Brief explanation: Globalize is an i18n library that supports formatting and parsing dates. Currently, gregorian is the only supported calendar. Although gregorian is internationally the most widely used calendar, there are other ones. Since we believe in the accessible web, we want to support them as well. [globalize issue #320](https://github.com/jquery/globalize/issues/320) has more details.
+Brief explanation: Globalize is an i18n library that supports formatting and parsing dates. Currently, gregorian is the only supported calendar. Although gregorian is the most widely used calendar, there are other ones. Since we believe in the accessible web, we want to support them as well. [Globalize issue #320](https://github.com/jquery/globalize/issues/320) has more details.
 
 Expected results: Formatting and parsing dates for locales that use non-gregorian calendars.
 
 Knowledge prerequisite: JavaScript, Mathematics (basic algebra), some experience with i18n will help.
 
-Skill level: novice to medium.
+Skill level: novice to medium
 
-IRC channel: #globalize on Freenode.
+IRC channel: #globalize on Freenode
 
-Mentor: Rafael Xavier.
+Mentor: Rafael Xavier, Jörn Zaefferer
 
 ## [Globalize](https://github.com/jquery/globalize/) - Runtime code (smaller and quicker) for production
 
-Brief explanation: Suppose we need a plural function for English, i.e., we need a function that given a number, outputs its plural form. So, in order to get that we need the English plural rules (from CLDR) and the library code to parse that rules in order to generate a simple function like this `function( count ){ return count == 1 ? "one" : "other"; }`. In the end, this tiny thing is what matters. What if we could precompile that at build time and get it deployed to the production bundle? [globalize issue #398](https://github.com/jquery/globalize/issues/398) has more details.
+Brief explanation: Suppose we need a plural function for English, i.e., we need a function that given a number, outputs its plural form. So, in order to get that we need the English plural rules (from CLDR) and the library code to parse those rules in order to generate a simple function like this `function( count ){ return count == 1 ? "one" : "other"; }`. In the end, this tiny thing is what matters. What if we could precompile that at build time and get it deployed to the production bundle? [Globalize issue #398](https://github.com/jquery/globalize/issues/398) has more details.
 
 Expected results: Generate runtime code for production environment. The runtime code should be smaller and runs faster than the full library.
 
-Knowledge prerequisite: JavaScript.
+Knowledge prerequisite: JavaScript
 
-Skill level: medium.
+Skill level: medium
 
-IRC channel: #globalize on Freenode.
+IRC channel: #globalize on Freenode
 
-Mentor: Rafael Xavier.
+Mentor: Rafael Xavier, Jörn Zaefferer
 
 ## [Globalize](https://github.com/jquery/globalize/) - Performance tests
 
-Brief explanation: Globalize's new features and bug fixes are implemented incrementally one at a time. Such change is reviewed before it gets merged onto the master code. Part of the review process is making sure the change adds no regression bugs, doesn't add excessive byte codes to the library, and doesn't harm performance. The first is checked automatically via our unit and functional tests. The second is assisted with a command line task that summarizes the gzipped bytes difference between two or more branches of interest. The third one is what we're looking for. We're interested in comparing how fixes or changes affect the systemic performance of the library. [globalize issue #397](https://github.com/jquery/globalize/issues/397) has more details.
+Brief explanation: Globalize's new features and bug fixes are implemented incrementally one at a time. Each change is reviewed before it gets merged into master. Part of the review process is making sure the change introduces no regressions, doesn't add excessive bytes to the library, and doesn't harm performance. The first is checked automatically via our unit and functional tests. The second is assisted with a command line task that summarizes the gzipped bytes difference between two or more branches of interest. The third one is what we're looking for. We're want to compare how fixes or changes affect the performance of the library. [Globalize issue #397](https://github.com/jquery/globalize/issues/397) has more details.
 
 Expected results: Create a performance test suite for Globalize. Compare performance metrics (benchmark) between two different branches.
 
 Knowledge prerequisite: JavaScript, Node.js, Mathematics, some experience with performance testing will help.
 
-Skill level: medium to high.
+Skill level: medium to high
 
-IRC channel: #globalize on Freenode.
+IRC channel: #globalize on Freenode
 
-Mentor: Rafael Xavier.
+Mentor: Rafael Xavier, Jörn Zaefferer
 
-## [Globalize](https://github.com/jquery/globalize/) - Use native Ecma-402 for improved performance
+## [Globalize](https://github.com/jquery/globalize/) - Use native ECMA-402 implementation
 
-Brief explanation: Globalize doesn't use native Ecma-402 yet, which could potentially improve date and number formatting performance. Can we use it? [globalize issue #399](https://github.com/jquery/globalize/issues/399) has more details.
+Brief explanation: Globalize doesn't use native ECMA-402 yet, which could potentially improve date and number formatting performance. We need to investigate the compatability between Globalize and ECMA-402 and options for optionally using it. [Globalize issue #399](https://github.com/jquery/globalize/issues/399) has more details.
 
-Expected results: Figure out whether native Ecma-402 (Intl) could be used reliably to improve Globalize's performance. In case it does, architect and implement a solution.
+Expected results: Figure out whether native ECMA-402 could be used reliably to improve Globalize's performance. In case it does, architect and implement a solution.
 
-Knowledge prerequisite: JavaScript.
+Knowledge prerequisite: JavaScript
 
-Skill level: high.
+Skill level: high
 
-IRC channel: #globalize on Freenode.
+IRC channel: #globalize on Freenode
 
-Mentor: Rafael Xavier.
+Mentor: Rafael Xavier, Jörn Zaefferer
 
 ## [scijs](https://github.com/scijs)
 
@@ -161,12 +161,12 @@ Skill level: medium
 
 IRC channel: #scijs on Freenode
 
-Mentor: Mikola Lysenko
+Mentor: Mikola Lysenko, Alexander Schmitz
 
 
 ## [Chassis](https://github.com/jquery/css-chassis) - Create a theme for a CMS that implements Chassis
 
-Brief explanation: In order to help expedite adoption of Chassis, we would like to have a few base themes for some major open source Content Management Systems that implement Chassis. This year we are hoping to target both Wordpress and Drupal. 
+Brief explanation: In order to help expedite adoption of Chassis, we would like to have a few base themes for some major open source Content Management Systems that implement Chassis. This year we are hoping to target both Wordpress and Drupal.
 
 Expected results: A new base theme for either Drupal or Wordpress that is ready for use.
 
@@ -182,7 +182,7 @@ Mentors: Sarah Frisk, Alexander Schmitz
 
 Brief explanation: Help style components for use of Javascript libraries. This includes tabs, menus, modal windows, etc.
 
-Expected results: Styled commonly used components, preferably with an example of it working with a major JS framework (jQuery mobile, jQuery UI, Angular, Ember, etc) 
+Expected results: Styled commonly used components, preferably with an example of it working with a major JS framework (jQuery mobile, jQuery UI, Angular, Ember, etc)
 
 Knowledge prerequisite: CSS, HTML, JavaScript
 
@@ -206,7 +206,7 @@ IRC channel: #css-chassis on Freenode
 
 Mentors: Sarah Frisk, Alexander Schmitz
 
-## [Chassis](https://github.com/jquery/css-chassis) - Create a theme roller for Chassis 
+## [Chassis](https://github.com/jquery/css-chassis) - Create a theme roller for Chassis
 
 Brief explanation: Create a theme roller for Chassis, that is to replace the theme roller for both jQuery Mobile and jQuery UI. For an example of what we mean by "theme roller" see: http://themeroller.jquerymobile.com More details on the [issue tracker](https://github.com/jquery/css-chassis/issues/20).
 
@@ -222,7 +222,7 @@ Mentors: Sarah Frisk, Alexander Schmitz
 
 ## [Chassis](https://github.com/jquery/css-chassis) - Work on the Chassis website, adding demos, tutorials, and API documentation
 
-Brief explanation: Since Chassis is looking to not only set standards for CSS, but also be compatible with multiple JS frameworks. For that we need documentation, demos, and tutorials.  
+Brief explanation: Since Chassis is looking to not only set standards for CSS, but also be compatible with multiple JS frameworks. For that we need documentation, demos, and tutorials.
 
 Expected results: Documentation on existing Chassis components, including examples of how to use them with different JavaScript frameworks.
 
@@ -234,7 +234,7 @@ IRC channel: #css-chassis on Freenode
 
 Mentors: Sarah Frisk, Alexander Schmitz
 
-## [Chassis](https://github.com/jquery/css-chassis) - Themes: Using the base classes for form elements/typography/components, come up with different implementations 
+## [Chassis](https://github.com/jquery/css-chassis) - Themes: Using the base classes for form elements/typography/components, come up with different implementations
 
 Brief explanation: Create multiple themes using the Chassis framework using the existing base classes.
 
@@ -265,7 +265,7 @@ Mentors: Alexander Schmitz, Sarah Frisk
 
 ## [jQuery Mobile](http://jquerymobile.com) - Switch library to use pointerevents
 
-Brief explanation: Currently the library abstracts mouse and touch events, with a plugin named vmouse. There is no direct support for Pointer Events. Implement Pointer Events throughout the library, to replace the vmouse plugin, and add [PEP (PointerEvents Polyfill)](https://github.com/jquery/pep/) to provide cross-browser coverage. 
+Brief explanation: Currently the library abstracts mouse and touch events, with a plugin named vmouse. There is no direct support for Pointer Events. Implement Pointer Events throughout the library, to replace the vmouse plugin, and add [PEP (PointerEvents Polyfill)](https://github.com/jquery/pep/) to provide cross-browser coverage.
 
 Expected results: Update the library to use Pointer Events and PEP.
 
@@ -296,7 +296,7 @@ Mentors: Alexander Schmitz, Sarah Frisk
 
 Brief explanation: We would like to develop a framework for the development and presentation of interactive tutorials. The system should contain some teaching material followed by a list of tasks that should be completed by the student to test their knowledge on the material presented. The teaching material could consist of videos and/or pdf slides. Each task that should be completed by the student will have hints that the student can reveal if they get stuck. The system should detect when the student has completed the task successfully, and offer the possibility to view the correct solution.
 
-Expected results: A new information architecture to create, organize and interact with our tutorials. 
+Expected results: A new information architecture to create, organize and interact with our tutorials.
 
 Knowledge Prerequisite: JavaScript, HTML, CSS, basic understanding of information architecture
 
@@ -310,7 +310,7 @@ Mentors: Anne-Gaelle Colom, Alexander Schmitz
 
 Brief explanation: We would like to develop a system that tracks jQuery issues on GitHub, which would enable us to see how many issues and how many PRs are open and closed over time as well as their average age and age range. We would also like to have tracking per team (each repo falls under the responsibility of a team), and who opened and closed PRs and issues. More details can be found on the [content issue](https://github.com/jquery/content/issues/4)
 
-Expected results: A visual tool to track the jQuery issues and PRs over time 
+Expected results: A visual tool to track the jQuery issues and PRs over time
 
 Knowledge Prerequisite: JavaScript, HTML, CSS, basic understanding of information architecture
 
@@ -352,7 +352,7 @@ Knowledge prerequisite:
 
 Skill level: (novice, medium, high)
 
-Mailing list or IRC channel: 
+Mailing list or IRC channel:
 
 Mentors:
 
