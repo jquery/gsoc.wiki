@@ -163,7 +163,7 @@ Mentor: Mikola Lysenko, Alexander Schmitz
 
 ## [Chassis](https://github.com/jquery/css-chassis) - Styling Components for JS Libraries
 
-Brief explanation: In order to help expedite adoption of Chassis, we would like to have a few base themes for some major open source Content Management Systems that implement Chassis. This year we are hoping to target both Wordpress and Drupal. This task will require familiarity with CMS platforms to create proper integration into that frameworks theming system. Sticking with the multilayered approach of chassis, this should include both a barebones started theme and a fully styled theme, based on the Chassis base theme
+Brief explanation: One of the goals of Chassis is to provide base styles and markup, that can be shared across many JavaScript libraries. Some library-specific layer may be necessary, so we want to explore this topic actively with input from existing libraries. Components should include common things like tabs, menus, modal windows, etc. Part of creating these components will include the need to evaluate the components for ease of integration into libraries, proper accessibility, and rendering performance. This task will require strong communication and organization skills. This task will require coordination between both chassis team members, and representatives of other projects.
 
 Expected results: Styled commonly used components, preferably with an example of it working with a major JS framework (jQuery Mobile, jQuery UI, Angular, Ember, etc)
 
@@ -177,7 +177,7 @@ Mentors: Sarah Frisk, Alexander Schmitz
 
 ## [Chassis](https://github.com/jquery/css-chassis) - Create a Pattern Library of Chassis components
 
-Brief explanation: Create a pattern library of all components for Chassis (including form elements, typography, and the CSS components for JS frameworks) all on one page. This will help for developing and testing the library, and can provide a quick overview for users. It might be possible to generate this page from inline documentation, using tools like hologram or StyleDocco. More details in the [issue tracker](https://github.com/jquery/css-chassis/issues/11).
+Brief explanation: Create a pattern library of all components for Chassis (including form elements, typography, and the CSS components for JS frameworks) all on one page. This will help for developing and testing the library, and can provide a quick overview for users. It might be possible to generate this page from inline documentation, using tools like hologram or StyleDocco. More details in the issue tracker. This will also tie into testing in several different ways, so it will require knowledge of basic testing practices, for integration into those efforts.
 
 Expected results: An organized, searchable page (or set of pages), of the Chassis components, potentially generated from inline documentation.
 
@@ -191,7 +191,7 @@ Mentors: Sarah Frisk, Alexander Schmitz
 
 ## [Chassis](https://github.com/jquery/css-chassis) - Work on the Chassis website, adding demos, tutorials, and API documentation
 
-Brief explanation: Since Chassis is looking to not only set standards for CSS, but also be compatible with multiple JS frameworks. For that we need documentation, demos, and tutorials.
+Brief explanation: Since Chassis is looking to not only set standards for CSS, but also be compatible with multiple JS frameworks. For that we need documentation, demos, and tutorials. Chassis needs a website to help get the word out and give a place to point both potential users and contributors at. We would like to re-use the existing jQuery foundation infrastructure where possible for this, using jquery-wp-content https://github.com/jquery/jquery-wp-content. jQuery Foundation have always prided themselves on the quality of the documentation. We need to work on the best way to document Chassis as its needs differer from other foundation projects being CSS based. Investigate other css frameworks and work on a reusable way to best document chassis.
 
 Expected results: Documentation on existing Chassis components, including examples of how to use them with different JavaScript frameworks.
 
@@ -205,7 +205,7 @@ Mentors: Sarah Frisk, Alexander Schmitz
 
 ## [Chassis](https://github.com/jquery/css-chassis) - Themes: Using the base classes for form elements/typography/components, come up with different implementations
 
-Brief explanation: Create multiple themes using the Chassis framework using the existing base classes.
+Brief explanation: Create multiple themes using the Chassis framework using the existing base classes. To encourage use of a variety of themes and custom theme development create a variety of starter themes for chassis. These could be as simple as a variation on the base theme using custom themeroller settings ( http://jqueryui.com/themeroller/ see gallery ) or as complex as a from scratch new implementation.
 
 Expected results: At least one complete alternative theme for Chassis.
 
@@ -219,7 +219,7 @@ Mentors: Sarah Frisk, Alexander Schmitz
 
 ## [Chassis](https://github.com/jquery/css-chassis) - Create a theme for a CMS that implements Chassis
 
-Brief explanation: In order to help expedite adoption of Chassis, we would like to have a few base themes for some major open source Content Management Systems that implement Chassis. This year we are hoping to target both Wordpress and Drupal.
+Brief explanation: In order to help expedite adoption of Chassis, we would like to have a few base themes for some major open source Content Management Systems that implement Chassis. This year we are hoping to target both Wordpress and Drupal. This task will require familiarity with CMS platforms to create proper integration into that frameworks theming system. Sticking with the multilayered approach of chassis, this should include both a barebones started theme and a fully styled theme, based on the Chassis base theme.
 
 Expected results: A new base theme for either Drupal or Wordpress that is ready for use.
 
@@ -233,7 +233,7 @@ Mentors: Sarah Frisk, Alexander Schmitz
 
 ## [Chassis](https://github.com/jquery/css-chassis) - Create a theme roller for Chassis
 
-Brief explanation: Create a theme roller for Chassis, that is to replace the theme roller for both jQuery Mobile and jQuery UI. For an example of what we mean by "theme roller" see: http://themeroller.jquerymobile.com More details on the [issue tracker](https://github.com/jquery/css-chassis/issues/20).
+Brief explanation: Create a theme roller for Chassis, that is to replace the theme roller for both jQuery Mobile and jQuery UI. For an example of what we mean by "theme roller" see: http://themeroller.jquerymobile.com More details on the issue tracker. This tool should provide the maximum amount of visual customization possible and reasonable in a GUI css tool, and should be implemented through the use of sass preprocessing. Ideally this would also implement contrast ratio checking for accessibility and suggest complementary colors similar to how the Kuler swatches work on the mobile theme roller. Additionally investigate porting this tool to a firefox / chrome extension to be able to do tweaks on your own actual site ( jQuery UI used to have a similar tool in a bookmarklet ).
 
 Expected results: A theme roller for Chassis that allows you to customize existing Chassis components utilizing the existing SCSS variables.
 
