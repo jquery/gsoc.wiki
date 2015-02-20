@@ -163,7 +163,7 @@ Mentor: Mikola Lysenko, Alexander Schmitz
 
 ## [Chassis](https://github.com/jquery/css-chassis) - Styling Components for JS Libraries
 
-Brief explanation: One of the goals of Chassis is to provide base styles that can be shared across many JavaScript libraries. Some library-specific layer may be necessary, so we want to explore this topic actively for some libraries. This should include tabs, menus, modal windows, etc.
+Brief explanation: Brief explanation: In order to help expedite adoption of Chassis, we would like to have a few base themes for some major open source Content Management Systems that implement Chassis. This year we are hoping to target both Wordpress and Drupal. This task will require familiarity with CMS platforms to create proper integration into that frameworks theming system. Sticking with the multilayered approach of chassis, this should include both a barebones started theme and a fully styled theme, based on the Chassis base theme
 
 Expected results: Styled commonly used components, preferably with an example of it working with a major JS framework (jQuery Mobile, jQuery UI, Angular, Ember, etc)
 
