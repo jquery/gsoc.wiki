@@ -1,12 +1,14 @@
 This is the jQuery Foundation's ideas list for Google Summer of Code 2015.
 
-If you're an interested student, [this brief guide](http://www.di.ens.fr/~baghdadi/TXT_blog/5_advices_to_get_your_proposal_accepted.lyx.html) might help. Or [this more recent, not-so-brief one](http://danielpocock.com/getting-selected-for-google-summer-of-code-2015). For general guidelines to contributing to jQuery Foundation projects, visit our [Contribute to jQuery](http://contribute.jquery.org/) site. When applying, consider using [this template](https://code.google.com/p/openintents/wiki/GSoCApplication) (adjust accordingly).
+If you're an interested student, [check out our Getting Started page](https://github.com/jquery/gsoc/wiki/Getting-started-for-students). For some further guidance, [this brief guide](http://www.di.ens.fr/~baghdadi/TXT_blog/5_advices_to_get_your_proposal_accepted.lyx.html) might help. Or [this more recent, not-so-brief one](http://danielpocock.com/getting-selected-for-google-summer-of-code-2015). For general guidelines to contributing to jQuery Foundation projects, visit our [Contribute to jQuery](http://contribute.jquery.org/) site. When applying, consider using [this template](https://code.google.com/p/openintents/wiki/GSoCApplication) (adjust accordingly).
 
 # Ideas
 
 These are grouped by project, then sorted by required skill level.
 
 ## [jQuery UI](http://jqueryui.com/) - new demo system
+
+**Please note: We already have several students working on proposals for this. We suggest you pick something else from the list, or suggest your own idea (see bottom of page for blue sky proposals)**
 
 Brief explanation: Demonstrating how to use the widgets, interactions and effects of jQuery UI is an integral part of the library. While there are existing demos, there is huge potential for improving these. There are almost no real-world demos, which could be built. Instead of forcing users to copy code to somewhere else, in order to experiment with it, we'd like to integrate `jsbin.com`, to make it trivial to edit each demo. [jqueryui.com issue #96](https://github.com/jquery/jqueryui.com/issues/96) has more details.
 
