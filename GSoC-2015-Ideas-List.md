@@ -20,7 +20,8 @@ Skill level: novice to medium
 
 IRC channel: #jqueryui-dev on Freenode
 
-Mentors: Jörn Zaefferer, Alexander Schmitz
+Mentors: Jörn Zaefferer ([jzaefferer](https://github.com/jzaefferer)), Alexander Schmitz ([arschmitz](https://github.com/arschmitz))
+
 
 ## [jQuery UI](http://jqueryui.com/) - interactions rewrite
 
@@ -34,7 +35,7 @@ Skill level: medium to high
 
 IRC channel: #jqueryui-dev on Freenode
 
-Mentors: Jörn Zaefferer, Alexander Schmitz
+Mentors: Jörn Zaefferer ([jzaefferer](https://github.com/jzaefferer)), Alexander Schmitz ([arschmitz](https://github.com/arschmitz))
 
 ## [jQuery UI](http://jqueryui.com/) - slider rewrite
 
@@ -48,7 +49,7 @@ Skill level: medium to high
 
 IRC channel: #jqueryui-dev on Freenode
 
-Mentors: Jörn Zaefferer, Alexander Schmitz
+Mentors: Jörn Zaefferer ([jzaefferer](https://github.com/jzaefferer)), Alexander Schmitz ([arschmitz](https://github.com/arschmitz))
 
 
 ## [QUnit](http://qunitjs.com/) - Better diff output
@@ -63,7 +64,7 @@ Skill level: novice to medium
 
 IRC channel: #jquery-dev on Freenode
 
-Mentors: Jörn Zaefferer, Leonardo Balter
+Mentors: Jörn Zaefferer ([jzaefferer](https://github.com/jzaefferer)), Leonardo Balter ([leobalter](https://github.com/leobalter))
 
 ## [QUnit](http://qunitjs.com/) - Standard reporter interface
 
@@ -77,7 +78,7 @@ Skill level: medium
 
 IRC channel: #jquery-dev on Freenode
 
-Mentors: Jörn Zaefferer, James M. Greene
+Mentors: Jörn Zaefferer ([jzaefferer](https://github.com/jzaefferer)), James M. Greene ([jamesmgreene](https://github.com/jamesmgreene))
 
 ## [QUnit](http://qunitjs.com/) - Support for nested suites
 
@@ -91,7 +92,7 @@ Skill level: medium
 
 IRC channel: #jquery-dev on Freenode
 
-Mentors: Jörn Zaefferer, James M. Greene
+Mentors: Jörn Zaefferer ([jzaefferer](https://github.com/jzaefferer)), James M. Greene ([jamesmgreene](https://github.com/jamesmgreene))
 
 ## [Globalize](https://github.com/jquery/globalize/) - Non-gregorian calendars
 
@@ -105,7 +106,7 @@ Skill level: novice to medium
 
 IRC channel: #globalize on Freenode
 
-Mentor: Rafael Xavier, Jörn Zaefferer
+Mentor: Rafael Xavier ([rxaviers](https://github.com/rxaviers)), Jörn Zaefferer ([jzaefferer](https://github.com/jzaefferer))
 
 ## [Globalize](https://github.com/jquery/globalize/) - Runtime code (smaller and quicker) for production
 
@@ -119,7 +120,7 @@ Skill level: medium
 
 IRC channel: #globalize on Freenode
 
-Mentor: Rafael Xavier, Jörn Zaefferer
+Mentor: Rafael Xavier ([rxaviers](https://github.com/rxaviers)), Jörn Zaefferer ([jzaefferer](https://github.com/jzaefferer))
 
 ## [Globalize](https://github.com/jquery/globalize/) - Performance tests
 
@@ -133,7 +134,7 @@ Skill level: medium to high
 
 IRC channel: #globalize on Freenode
 
-Mentor: Rafael Xavier, Jörn Zaefferer
+Mentor: Rafael Xavier ([rxaviers](https://github.com/rxaviers)), Jörn Zaefferer ([jzaefferer](https://github.com/jzaefferer))
 
 ## [Globalize](https://github.com/jquery/globalize/) - Use native Ecma-402 implementation
 
@@ -147,7 +148,7 @@ Skill level: high
 
 IRC channel: #globalize on Freenode
 
-Mentor: Rafael Xavier, Jörn Zaefferer
+Mentor: Rafael Xavier ([rxaviers](https://github.com/rxaviers)), Jörn Zaefferer ([jzaefferer](https://github.com/jzaefferer))
 
 ## [scijs](https://github.com/scijs)
 
@@ -161,7 +162,7 @@ Skill level: medium
 
 IRC channel: #scijs on Freenode
 
-Mentor: Mikola Lysenko, Alexander Schmitz
+Mentor: Mikola Lysenko ([mikolalysenko](https://github.com/mikolalysenko)), Alexander Schmitz ([arschmitz](https://github.com/arschmitz))
 
 ## [Chassis](https://github.com/jquery/css-chassis) - Styling Components for JS Libraries
 
@@ -175,7 +176,7 @@ Skill level: novice to medium
 
 IRC channel: #css-chassis on Freenode
 
-Mentors: Sarah Frisk, Alexander Schmitz
+Mentors: Sarah Frisk ([sfrisk](https://github.com/sfrisk)), Alexander Schmitz ([arschmitz](https://github.com/arschmitz))
 
 ## [Chassis](https://github.com/jquery/css-chassis) - Create a Pattern Library of Chassis components
 
@@ -189,7 +190,7 @@ Skill level: medium
 
 IRC channel: #css-chassis on Freenode
 
-Mentors: Sarah Frisk, Alexander Schmitz
+Mentors: Sarah Frisk ([sfrisk](https://github.com/sfrisk)), Alexander Schmitz ([arschmitz](https://github.com/arschmitz))
 
 ## [Chassis](https://github.com/jquery/css-chassis) - Work on the Chassis website, adding demos, tutorials, and API documentation
 
@@ -203,7 +204,7 @@ Skill level: medium
 
 IRC channel: #css-chassis on Freenode
 
-Mentors: Sarah Frisk, Alexander Schmitz
+Mentors: Sarah Frisk ([sfrisk](https://github.com/sfrisk)), Alexander Schmitz ([arschmitz](https://github.com/arschmitz))
 
 ## [Chassis](https://github.com/jquery/css-chassis) - Themes: Using the base classes for form elements/typography/components, come up with different implementations
 
@@ -217,7 +218,7 @@ Skill level: medium
 
 IRC channel: #css-chassis on Freenode
 
-Mentors: Sarah Frisk, Alexander Schmitz
+Mentors: Sarah Frisk ([sfrisk](https://github.com/sfrisk)), Alexander Schmitz ([arschmitz](https://github.com/arschmitz))
 
 ## [Chassis](https://github.com/jquery/css-chassis) - Create a theme for a CMS that implements Chassis
 
@@ -231,7 +232,7 @@ Skill level: medium to high
 
 IRC channel: #css-chassis on Freenode
 
-Mentors: Sarah Frisk, Alexander Schmitz
+Mentors: Sarah Frisk ([sfrisk](https://github.com/sfrisk)), Alexander Schmitz ([arschmitz](https://github.com/arschmitz))
 
 ## [Chassis](https://github.com/jquery/css-chassis) - Create a theme roller for Chassis
 
@@ -245,7 +246,7 @@ Skill level: high
 
 IRC channel: #css-chassis on Freenode
 
-Mentors: Sarah Frisk, Alexander Schmitz
+Mentors: Sarah Frisk ([sfrisk](https://github.com/sfrisk)), Alexander Schmitz ([arschmitz](https://github.com/arschmitz))
 
 ## [jQuery Mobile](http://jquerymobile.com) - Upgrade and cleanup test suite
 
@@ -259,7 +260,7 @@ Skill level: medium to high
 
 IRC channel: #jqueryui-dev
 
-Mentors: Alexander Schmitz, Sarah Frisk
+Mentors: Alexander Schmitz ([arschmitz](https://github.com/arschmitz)), Sarah Frisk ([sfrisk](https://github.com/sfrisk))
 
 ## [jQuery Mobile](http://jquerymobile.com) - Switch library to use pointerevents
 
@@ -273,7 +274,7 @@ Skill level: medium to high
 
 IRC channel: #jqueryui-dev
 
-Mentors: Alexander Schmitz, Sarah Frisk
+Mentors: Alexander Schmitz ([arschmitz](https://github.com/arschmitz)), Sarah Frisk ([sfrisk](https://github.com/sfrisk))
 
 ## [jQuery Mobile](http://jquerymobile.com) - Prototype JavaScript transition module
 
@@ -287,7 +288,7 @@ Skill level: medium to high
 
 IRC channel: #jqueryui-dev
 
-Mentors: Alexander Schmitz, Sarah Frisk
+Mentors: Alexander Schmitz ([arschmitz](https://github.com/arschmitz)), Sarah Frisk ([sfrisk](https://github.com/sfrisk))
 
 ## [jQuery Learning Center](http://learn.jquery.com/) - Interactive tutorials for learn and other sites
 
@@ -301,7 +302,7 @@ Skill level: medium to high
 
 IRC channel: #jquery-content on Freenode
 
-Mentors: Anne-Gaelle Colom, Alexander Schmitz
+Mentors: Anne-Gaelle Colom ([agcolom](https://github.com/agcolom)), Alexander Schmitz ([arschmitz](https://github.com/arschmitz))
 
 ## [jQuery Content](https://github.com/jquery/content) - Tracking of jQuery Issues on GitHub
 
@@ -315,7 +316,7 @@ Skill level: medium to high
 
 IRC channel: #jquery-content on Freenode
 
-Mentors: Anne-Gaelle Colom, Alexander Schmitz
+Mentors: Anne-Gaelle Colom ([agcolom](https://github.com/agcolom)), Alexander Schmitz ([arschmitz](https://github.com/arschmitz))
 
 ## [jQuery Core](http://jquery.com/) - better testing infrastructure
 
@@ -333,7 +334,7 @@ Skill level: high
 
 IRC channel: #jquery-dev on Freenode
 
-Mentors: Oleg Gaidarenko, Jörn Zaefferer
+Mentors: Oleg Gaidarenko ([markelog](https://github.com/markelog)), Jörn Zaefferer ([jzaefferer](https://github.com/jzaefferer))
 
 --
 
