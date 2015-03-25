@@ -150,13 +150,27 @@ IRC channel: #globalize on Freenode
 
 Mentor: Rafael Xavier ([rxaviers](https://github.com/rxaviers)), Jörn Zaefferer ([jzaefferer](https://github.com/jzaefferer))
 
-## [scijs](https://github.com/scijs)
+## [scijs](https://github.com/scijs): Bindings
 
 Brief explanation: Building a collection of high-performance numerical computing tools for the browser. This will be achieved by transpiling appropriate C/C++ libraries via emscripten.
 
 Expected results: To have a lean library of general-interest numerical computing functions to be used inside the Browser which can be used in areas such as statistics, data visualisation, image and audio processing. In particular, algorithms of the library will prove useful in improving speed of front-end displays, e.g. responsive interfaces and allowing novel web applications. The project hopes to advance the web by building a bridge between front-end development and the scientific community.
 
 Knowledge prerequisite: JavaScript, C, C++
+
+Skill level: medium
+
+IRC channel: #scijs on Freenode
+
+Mentor: Mikola Lysenko ([mikolalysenko](https://github.com/mikolalysenko)), Alexander Schmitz ([arschmitz](https://github.com/arschmitz))
+
+## [scijs](https://github.com/scijs):  Native JS algorithms
+
+Brief explanation: The goal of SciJS is to create an ecosystem for numerical computing in JavaScript.  To complement the efforts in binding/porting existing libraries, we would also like to develop native idiomatic JavaScript implementations of some commonly used functionality in parallel, both to supplement education and to facilitate the research of new techniques which may be more adapted to the browser environment.
+
+Expected results: The goal for this project would be to implement some basic functions for working with dense matrices.  In order of priority, the goal would be to create 1. a robust linear solver, 2. fast code for linear least squares fitting, 3. singular value decomposition.  Time permitting, other linear algebra tools including various matrix factorizations, convex optimization tools or sparse solvers could be attempted.  Each piece of functionality would be implemented as an independent module and published to npm.
+
+Knowledge prerequisite: JavaScript, Linear algebra, Numerical methods
 
 Skill level: medium
 
