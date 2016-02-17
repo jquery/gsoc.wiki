@@ -36,3 +36,35 @@ When adding an idea to this section, please try to include the following data:
 * if applicable, links to more information or discussions
 * mailing list or IRC channel for your application/library/module
 * your name and email address for contact (if you're willing to be a mentor)
+
+## jQuery Mobile
+
+Brief explanation: jQuery Mobile currently has a large backlog of un-triaged, unfixed, or stale issues. We are looking for someone to take ownership of the issue tracker and clean up its current state. This person will need to be comfortable working with a large diverse group of people both part of the team and community members. Candidates should be comfortable with
+* Use of GitHub issue tracker
+* Responding to community members who have opened bugs
+* Diagnosing and reproducing bug reports
+* Fixing basic JS and CSS issues
+* Working both independently and with a team
+
+Expected results:
+Reduce the jQuery Mobile issue back log to a manageable state ( < 100 open issues ) and t label and organize remaining issues.
+
+Knowledge prerequisite:
+HTML, JS, CSS
+
+Skill level: (novice, medium, high)
+novice - medium
+Mailing list or IRC channel:
+#jquery-ui on freenode
+
+Mentors:
+Alexander Schmitz ( arschmitz@gmail.com )
+When adding an idea to this section, please try to include the following data:
+* if the application is not widely known, a description of what it does and where its code lives
+* a brief explanation
+* the expected results
+* pre-requisites for working on your project
+* if applicable, links to more information or discussions
+* mailing list or IRC channel for your application/library/module
+* your name and email address for contact (if you're willing to be a mentor)
+
