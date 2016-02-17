@@ -15,7 +15,7 @@ Brief explanation: jQuery Mobile currently has a large backlog of un-triaged, un
 * Fixing basic JS and CSS issues
 * Working both independently and with a team
 
-Expected results: Reduce the jQuery Mobile issue back log to a manageable state ( < 100 open issues ) and t label and organize remaining issues.
+Expected results: Reduce the jQuery Mobile issue back log to a manageable state ( < 100 open issues ) and label and organize remaining issues.
 
 Knowledge prerequisite:
 HTML, JS, CSS
