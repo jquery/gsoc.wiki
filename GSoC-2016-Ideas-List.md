@@ -55,7 +55,7 @@ HTML, JS, CSS
 Skill level: (novice, medium, high)
 novice - medium
 Mailing list or IRC channel:
-#jquery-ui on freenode
+`#jquery-ui` on freenode
 
 Mentors:
 Alexander Schmitz ( arschmitz@gmail.com )
