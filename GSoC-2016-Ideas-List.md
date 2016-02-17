@@ -40,9 +40,9 @@ IRC channel: #jquery-dev on Freenode
 
 Mentors: [Jörn Zaefferer](https://github.com/jzaefferer), [Leo Balter](https://github.com/leobalter))
 
-## [commitplease](https://github.com/jzaefferer/commitplease) - Support Angular commit message format
+## [commitplease](https://github.com/jzaefferer/commitplease) - Support various commit message formats presets
 
-Brief explanation: Commitplease is a tool used in various jQuery Foundation projects (and elsewhere) to validate git commit message as the git user enters them on the command line. This leads to consistent commit messages, which helps with debugging and automatically generating changelogs. The current version of commitplease allows some customizations, but not enough to support for example the [Angular commit message format](https://github.com/angular/angular.js/blob/master/CONTRIBUTING.md#commit). The goal of this is to extend commitplease to support that format. Once that is done, other related issues can be addressed and projects can be encouraged to adopt the tool.
+Brief explanation: Commitplease is a tool used in various jQuery Foundation projects (and elsewhere) to validate git commit message as the git user enters them on the command line. This leads to consistent commit messages, which helps with debugging and automatically generating changelogs. The current version of commitplease allows some customizations, but not enough to support for example the [Angular commit message format](https://github.com/angular/angular.js/blob/master/CONTRIBUTING.md#commit). The goal of this is to extend commitplease to support that format and others, as presets, similar to how [jscs](http://jscs.info/) uses presets. Related issues should be addressed along the way.
 
 Expected results: An implementation of the Angular commit message format in the existing commitplease validator module (addressing issue [#43](https://github.com/jzaefferer/commitplease/issues/43). Adoption of that new feature in a few projects, like angular itself.
 
