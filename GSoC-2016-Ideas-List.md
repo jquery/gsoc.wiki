@@ -38,7 +38,7 @@ Skill level: medium
 
 IRC channel: #jquery-dev on Freenode
 
-Mentors: [Jörn Zaefferer](https://github.com/jzaefferer), [Leo Balter](https://github.com/leobalter))
+Mentors: [Jörn Zaefferer](https://github.com/jzaefferer), [Leo Balter](https://github.com/leobalter)
 
 ## [commitplease](https://github.com/jzaefferer/commitplease) - Support various commit message formats presets
 
