@@ -6,7 +6,39 @@ If you're an interested student, [check out our Getting Started page](https://gi
 
 These are grouped by project, then sorted by required skill level.
 
-COMING SOON
+## [jQuery Mobile](https://jquerymobile.com/) - Bug Hunt
+
+Brief explanation: jQuery Mobile currently has a large backlog of un-triaged, unfixed, or stale issues. We are looking for someone to take ownership of the issue tracker and clean up its current state. This person will need to be comfortable working with a large diverse group of people both part of the team and community members. Candidates should be comfortable with
+* Use of GitHub issue tracker
+* Responding to community members who have opened bugs
+* Diagnosing and reproducing bug reports
+* Fixing basic JS and CSS issues
+* Working both independently and with a team
+
+Expected results: Reduce the jQuery Mobile issue back log to a manageable state ( < 100 open issues ) and t label and organize remaining issues.
+
+Knowledge prerequisite:
+HTML, JS, CSS
+
+Skill level: novice - medium
+
+Mailing list or IRC channel: `#jquery-ui` on freenode
+
+Mentors: Alexander Schmitz ( arschmitz@gmail.com )
+
+## [QUnit](http://qunitjs.com/) - Standard reporter interface
+
+Brief explanation: We want to provide a reporter interface that we can share with other testing tools like Jasmine and Mocha, to make it easier for integration tools - like Karma, browserstack-runner, grunt plugins - to hook into QUnit and other tools. Anyone writing a new JavaScript testing tool should be encouraged to provide the same interface, making it more reasonable to support these tools. [QUnit issue #531](https://github.com/jquery/qunit/issues/531) has more details. The [js-reporters](https://github.com/js-reporters/js-reporters) repo contains a draft specifiction as well as adapters for various frameworks. This requires communication with the QUnit team, as well as the maintainers and contributors of other open-source projects. 
+
+Expected results: Implementing the js-reporters specification in QUnit, figuring out the missing details along the way. And at least one pull requests to use that interface (with the existing adapters) in integration tools like [Karma](https://github.com/karma-runner/karma) or [browserstack-runner](https://github.com/browserstack/browserstack-runner/). Gaining contributors to the js-reporters project will be a big plus.
+
+Knowledge prerequisite: JavaScript, unit testing, GitHub
+
+Skill level: medium
+
+IRC channel: #jquery-dev on Freenode
+
+Mentors: Jörn Zaefferer ([jzaefferer](https://github.com/jzaefferer)), Leo Balter ([leobalter](https://github.com/leobalter))
 
 --
 
@@ -36,35 +68,3 @@ When adding an idea to this section, please try to include the following data:
 * if applicable, links to more information or discussions
 * mailing list or IRC channel for your application/library/module
 * your name and email address for contact (if you're willing to be a mentor)
-
-## jQuery Mobile
-
-Brief explanation: jQuery Mobile currently has a large backlog of un-triaged, unfixed, or stale issues. We are looking for someone to take ownership of the issue tracker and clean up its current state. This person will need to be comfortable working with a large diverse group of people both part of the team and community members. Candidates should be comfortable with
-* Use of GitHub issue tracker
-* Responding to community members who have opened bugs
-* Diagnosing and reproducing bug reports
-* Fixing basic JS and CSS issues
-* Working both independently and with a team
-
-Expected results:
-Reduce the jQuery Mobile issue back log to a manageable state ( < 100 open issues ) and t label and organize remaining issues.
-
-Knowledge prerequisite:
-HTML, JS, CSS
-
-Skill level: (novice, medium, high)
-novice - medium
-Mailing list or IRC channel:
-`#jquery-ui` on freenode
-
-Mentors:
-Alexander Schmitz ( arschmitz@gmail.com )
-When adding an idea to this section, please try to include the following data:
-* if the application is not widely known, a description of what it does and where its code lives
-* a brief explanation
-* the expected results
-* pre-requisites for working on your project
-* if applicable, links to more information or discussions
-* mailing list or IRC channel for your application/library/module
-* your name and email address for contact (if you're willing to be a mentor)
-
