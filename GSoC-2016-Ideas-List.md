@@ -82,6 +82,50 @@ Mailing list or IRC channel: #jquery-dev
 
 Mentors: Mentors: [Jörn Zaefferer](https://github.com/jzaefferer), [Alexander Schmitz](https://github.com/arschmitz)
 
+
+## [Chassis](http://css-chassis.com/) - Components for CSS Framework and Javascript Libraries
+
+Brief explanation: Chassis is creating open standards designed for CSS libraries, JavaScript UI libraries, and web developers in general. Chassis is developing base styles and designing markups that can be easily shared across various javascript libraries. 
+
+This project will include working on styles and markup of some common components of  css framework like Grids and Forms and some UI components like tabs, panels, menus, modals and popups. This task may include the need to evaluate the components for ease of integration into libraries, proper accessibility, and rendering performance. Applicants for this project will be expected to showcase their abilities either by contributing code to the Chassis repo or providing some sample work.  Examples of possible sample work can be found below:
+
+* [Apple's Calculator](http://codepen.io/sfrisk/pen/BymJer)
+* [Button Hover Effects](http://codepen.io/kristyjy/pen/adXxax)
+* [Search Bar Animation](http://codepen.io/kristyjy/pen/zGOXYb)
+
+All Code samples will be expected to work in Safari, Chrome, Firefox, IE 11, IE 10
+
+Expected results: Styling for basic css framework components like grid, and javascript library components like tabs, menus, with, preferably, a working example with jquery-ui or jquery-mobile. At least five components must be completed as part of the project.
+
+Knowledge prerequisite: html, javascript, css, scss, designing skills, jquery-ui/jquery-mobile. 
+
+Skill level: medium - high
+
+IRC channel: #css-chassis on Freenode
+
+Mentors: [Rohit Mulange](https://github.com/geekman-rohit), [Sarah Frisk](https://github.com/sfrisk)
+
+## [Chassis](http://css-chassis.com/) - Chassis website with Theme and Template Library
+
+Brief explanation: Chassis is creating open standards designed for CSS libraries, JavaScript UI libraries, and web developers in general. Chassis currently needs a website with documentation, tutorials which also showcases the use of chassis using some starter templates and alternative themes.  
+
+This Project will include designing and developing the website, starter templates that showcase basic usage of Chassis and alternative themes for chassis. Applicant to this project may also have to help with writing documentation for Chassis and website content. 
+
+The chassis website should preferably reuse the existing jQuery foundation infrastructure where possible for the website. (Please see [jquery-wp-content](https://github.com/jquery/jquery-wp-content)). 
+
+Applicants must showcase their web design skills by providing sample work (eg. A fully working website they designed and made, a sample Wordpress theme, etc)
+
+Expected results: A Chassis website including documentation, tutorials, and at least one starter template and one chassis theme.
+
+Knowledge prerequisite: html, javascript, css, scss, designing skills
+
+Skill level: medium - high
+
+IRC channel: #css-chassis on Freenode
+
+Mentors: [Rohit Mulange](https://github.com/geekman-rohit), [Sarah Frisk](https://github.com/sfrisk)
+
+
 --
 
 # Blue Sky proposals
