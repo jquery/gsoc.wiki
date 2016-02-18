@@ -138,7 +138,7 @@ Skill level: medium to high
 
 IRC channel: #jquery-content on Freenode
 
-Mentors: Anne-Gaelle Colom ([agcolom](https://github.com/agcolom)), Aurelio De Rosa ([AurelioDeRosa](https://github.com/AurelioDeRosa))
+Mentors: [Anne-Gaelle Colom] (https://github.com/agcolom), [Aurelio De Rosa](https://github.com/AurelioDeRosa)
 --
 
 # Blue Sky proposals
