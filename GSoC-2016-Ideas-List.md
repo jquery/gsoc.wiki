@@ -26,7 +26,7 @@ Mailing list or IRC channel: `#jquery-ui` on freenode
 
 Mentors: [Alexander Schmitz](https://github.com/arschmitz), [Jörn Zaefferer](https://github.com/jzaefferer)
 
-## jQuery UI - Native select button
+## [jQuery UI](http://jqueryui.com) - Native select button
 
 Brief explanation: jQuery UI has a custom selectmenu widget. We would like to add support for native select with styled button. This will be mostly useful on mobile devices where the soft keyboard select may be more user friendly especially with long lists. jQuery Mobile does something similar to this now.
 
