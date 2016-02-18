@@ -40,6 +40,20 @@ Mailing list or IRC channel: `#jquery-ui` on freenode
 
 Mentors: [Alexander Schmitz](https://github.com/arschmitz), 
 
+## PEP - W3C test suite
+
+Brief explanation: PEP is a polyfill for the W3C pointer events spec. to ensure the polyfill is complete we would like to run against the official W3C test suite as part of our CI. This task to to finish hooking these tests into our test suite which automates the manual W3C tests via webdriver.
+
+Expected results: 100% test coverage for the W3C pointer events test suite
+
+Knowledge prerequisite: JS, testing, Knowledge of webdriver, Pointer events, touch events a plus
+
+Skill level: medium - high
+
+Mailing list or IRC channel: `#pep` on freenode
+
+Mentors: 
+
 ## [QUnit](http://qunitjs.com/) - Standard reporter interface
 
 Brief explanation: We want to provide a reporter interface that we can share with other testing tools like Jasmine and Mocha, to make it easier for integration tools - like Karma, browserstack-runner, grunt plugins - to hook into QUnit and other tools. Anyone writing a new JavaScript testing tool should be encouraged to provide the same interface, making it more reasonable to support these tools. [QUnit issue #531](https://github.com/jquery/qunit/issues/531) has more details. The [js-reporters](https://github.com/js-reporters/js-reporters) repo contains a draft specifiction as well as adapters for various frameworks. This requires communication with the QUnit team, as well as the maintainers and contributors of other open-source projects. 
