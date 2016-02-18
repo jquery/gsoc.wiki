@@ -26,6 +26,20 @@ Mailing list or IRC channel: `#jquery-ui` on freenode
 
 Mentors: [Alexander Schmitz](https://github.com/arschmitz), [Jörn Zaefferer](https://github.com/jzaefferer)
 
+## jQuery UI - Native select button
+
+Brief explanation: jQuery UI has a custom selectmenu widget. We would like to add support for native select with styled button. This will be mostly useful on mobile devices where the soft keyboard select may be more user friendly especially with long lists. jQuery Mobile does something similar to this now.
+
+Expected results:
+Implement a native version of the selectmenu with a custom button. 
+Knowledge prerequisite: JS, CSS, HTML, Knowledge of accessibility tools like screen readers a plus
+
+Skill level: Medium
+
+Mailing list or IRC channel: `#jquery-ui` on freenode
+
+Mentors: [Alexander Schmitz](https://github.com/arschmitz), 
+
 ## [QUnit](http://qunitjs.com/) - Standard reporter interface
 
 Brief explanation: We want to provide a reporter interface that we can share with other testing tools like Jasmine and Mocha, to make it easier for integration tools - like Karma, browserstack-runner, grunt plugins - to hook into QUnit and other tools. Anyone writing a new JavaScript testing tool should be encouraged to provide the same interface, making it more reasonable to support these tools. [QUnit issue #531](https://github.com/jquery/qunit/issues/531) has more details. The [js-reporters](https://github.com/js-reporters/js-reporters) repo contains a draft specifiction as well as adapters for various frameworks. This requires communication with the QUnit team, as well as the maintainers and contributors of other open-source projects. 
