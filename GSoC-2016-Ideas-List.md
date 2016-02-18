@@ -126,6 +126,19 @@ IRC channel: #css-chassis on Freenode
 Mentors: [Rohit Mulange](https://github.com/geekman-rohit), [Sarah Frisk](https://github.com/sfrisk)
 
 
+## [jQuery Learning Center](http://learn.jquery.com/) - Interactive tutorials for learn and other sites
+
+Brief explanation: We would like to develop a framework for the development and presentation of interactive tutorials. The system should contain some teaching material followed by a list of tasks that should be completed by the student to test their knowledge on the material presented. The teaching material could consist of videos and/or pdf slides. Each task that should be completed by the student will have hints that the student can reveal if they get stuck. The system should detect when the student has completed the task successfully, and offer the possibility to view the correct solution. Please see the corresponding [Github issue](https://github.com/jquery/learn.jquery.com/issues/641) 
+
+Expected results: A new information architecture to create, organize and interact with our tutorials.
+
+Knowledge Prerequisite: JavaScript, HTML, CSS, basic understanding of information architecture
+
+Skill level: medium to high
+
+IRC channel: #jquery-content on Freenode
+
+Mentors: Anne-Gaelle Colom ([agcolom](https://github.com/agcolom)), Aurelio De Rosa ([AurelioDeRosa](https://github.com/AurelioDeRosa))
 --
 
 # Blue Sky proposals
