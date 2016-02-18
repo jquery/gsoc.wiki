@@ -40,7 +40,7 @@ Mailing list or IRC channel: `#jquery-ui` on freenode
 
 Mentors: [Alexander Schmitz](https://github.com/arschmitz), 
 
-## PEP - W3C test suite
+## [PEP](https://github.com/jquery/pep) - W3C test suite
 
 Brief explanation: PEP is a polyfill for the W3C pointer events spec. to ensure the polyfill is complete we would like to run against the official W3C test suite as part of our CI. This task to to finish hooking these tests into our test suite which automates the manual W3C tests via webdriver.
 
