@@ -110,7 +110,7 @@ Mailing list or IRC channel: #jquery-dev
 
 Mentors: Mentors: [Jörn Zaefferer](https://github.com/jzaefferer), [Alexander Schmitz](https://github.com/arschmitz)
 
-## [project]
+## [Chassis](http://css-chassis.com/) - Framework benchmark tests
 
 Brief explanation: Chassis in an effort to be the best of breed CSS framework based not only on standards and modern principles but an emphasis on performance wants to create a set of benchmarks that can be run on different components from a variety of existing css frameworks to measure rendering performance. This will help us to identify key performance bottlenecks in other frameworks and avoid them. We have a POC for this already but it needs to be made to better represent the indicators we are looking for and be set up in a reusable stable environment.
 
