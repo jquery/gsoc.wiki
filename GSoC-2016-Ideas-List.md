@@ -140,6 +140,44 @@ IRC channel: #jquery-content on Freenode
 
 Mentors: [Anne-Gaelle Colom] (https://github.com/agcolom), [Aurelio De Rosa](https://github.com/AurelioDeRosa)
 
+## [Hammer.js - Module System](https://hammerjs.github.io)
+Brief explanation: Hammer.js is currently not using any typeof module system for managing the different files and components within the library. We would like to switch to use ES6 modules for managing the files that make up hammer.js along with this we would like the build updated to be able to exclude different recognizers or input types. 
+
+Expected results: Hammer.js and its build process are converted completely to use ES6 Modules and the build updated to be able to exclude optional recognizers or input types.
+
+Knowledge prerequisite: JS
+
+Skill level: Medium
+
+Mailing list or IRC channel: [Hammer.js on Slack](https://hammerjs.herokuapp.com/) or hammerjs.irc.slack.com on irc
+
+Mentors: Chris Thoburn(https://github.com/runspired), [Alexander Schmitz](https://github.com/arschmitz)
+
+## [Hammer.js - Testing update](https://hammerjs.github.io)
+Brief explanation: The Hammer.js test suite has become outdated. The test suite needs to be updated and gaps in coverage filled in. We also need to start testing on multiple browsers as part of the CI process including adding functional testing. We are looking for someone that would like to overhaul and update our test suite to a modern Unit testing framework and add functional test.
+
+Expected results: Hammer.js tests will be updated to lastest unit testing framework and have functional tests added.
+Knowledge prerequisite: JS, HTML, Testing
+
+Skill level: Medium
+
+Mailing list or IRC channel: [Hammer.js on Slack](https://hammerjs.herokuapp.com/) or hammerjs.irc.slack.com on irc
+
+Mentors: Chris Thoburn(https://github.com/runspired), [Alexander Schmitz](https://github.com/arschmitz)
+
+## [Hammer.js - Website and api facelift](https://hammerjs.github.io)
+Brief explanation: The Hammer.js website and api documentation need a facelift and a modernized build process. The current website has been around for several years and has become a bit dated. We want someone to redesign and rebuild our website and api documentation to give it a new fresh look and make it easier to use. 
+
+The current website also uses make to build and has several manually installed dependencies. We would like to update this to use a modern node build process and task runner as part of this process.
+
+Expected results: A new redesigned website and api documentation for hammer.js and new modern node based build process for it.
+Knowledge prerequisite: JS, HTML, Testing
+
+Skill level: Medium
+
+Mailing list or IRC channel: [Hammer.js on Slack](https://hammerjs.herokuapp.com/) or hammerjs.irc.slack.com on irc
+
+Mentors: Chris Thoburn(https://github.com/runspired), [Alexander Schmitz](https://github.com/arschmitz)
 --
 
 # Blue Sky proposals
