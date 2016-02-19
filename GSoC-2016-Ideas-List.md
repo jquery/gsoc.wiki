@@ -26,23 +26,17 @@ Mailing list or IRC channel: `#jquery-ui` on freenode
 
 Mentors: [Alexander Schmitz](https://github.com/arschmitz), [Jörn Zaefferer](https://github.com/jzaefferer)
 
-## [jQuery Mobile](https://jquerymobile.com/) - Bug Hunt
+## [jQuery Mobile](http://jquerymobile.com) - Prototype JavaScript transition module
 
-Brief explanation: jQuery Mobile currently has a large backlog of un-triaged, unfixed, or stale issues. We are looking for someone to take ownership of the issue tracker and clean up its current state. This person will need to be comfortable working with a large diverse group of people both part of the team and community members. Candidates should be comfortable with
-* Use of GitHub issue tracker
-* Responding to community members who have opened bugs
-* Diagnosing and reproducing bug reports
-* Fixing basic JS and CSS issues
-* Working both independently and with a team
+Brief explanation: Currently the library uses CSS transitions and animations. These have been found to be a less than ideal solution, compared to JavaScript based animations, for the libraries needs. Prototype a new transition module using JavaScript based animations, based on jQuery's animation module.
 
-Expected results: Reduce the jQuery Mobile issue back log to a manageable state ( < 100 open issues ) and label and organize remaining issues.
+Expected results: A new JavaScript based transition module.
 
-Knowledge prerequisite:
-HTML, JS, CSS
+Knowledge prerequisite: JavaScript (timers, animations), CSS, HTML, basic understanding of performance testing
 
-Skill level: novice - medium
+Skill level: medium to high
 
-Mailing list or IRC channel: `#jquery-ui` on freenode
+IRC channel: #jqueryui-dev
 
 Mentors: [Alexander Schmitz](https://github.com/arschmitz), [Jörn Zaefferer](https://github.com/jzaefferer)
 
