@@ -207,6 +207,131 @@ Mailing list or IRC channel: [Hammer.js on Slack](https://hammerjs.herokuapp.com
 
 Mentors: [Chris Thoburn](https://github.com/runspired), [Alexander Schmitz](https://github.com/arschmitz)
 
+
+## Implement [Dojo 2](https://github.com/dojo/meta) internationalization API, extending jquery/globalize
+
+Brief explanation: Wrap jquery/globalize to support features and flexibility needed for dojo/i18n, per our [guidelines](https://drive.google.com/open?id=1F2ei2Dbz0BlDZuhFFvcyQxkbk4ESkH90wVTCll5E1lo&authuser=0)
+
+Expected results: A modern internationaliztion solution for Dojo 2 including translations, currency, and date/time localizations. Tests and documentation.
+
+Knowledge prerequisite: JavaScript, ES6, TypeScript, some experience with internationalization including CLDR.
+
+Skill level: medium to expert
+
+IRC channel: #dojo on Freenode
+
+Mentors: [Mangala Sadhu Sangeet Singh Khalsa](https://github.com/msssk), [Dylan Schiemann](@dylans)
+
+## Implement [Dojo 2](https://github.com/dojo/meta) build system
+
+Brief explanation: Work on Dojo 2 build system, leveraging Grunt and/or Gulp, TypeScript language services, UglifyJS and/or Closure Compiler, and other utilities to deliver optimized JavaScript source code
+
+Expected results: A build system that can optimize source code based on configuration for Dojo 2 applications. Tests and documentation.
+
+Knowledge prerequisite: JavaScript, ES6, TypeScript, some experience with build automation and optimization systems
+
+Skill level: medium to expert
+
+IRC channel: #dojo on Freenode
+
+Mentors: [Kitson Kelly](@kitsonk), [Dylan Schiemann](@dylans)
+
+## Implement [Dojo 2](https://github.com/dojo/meta) GFX
+
+Brief explanation: Created next version of a native vector graphics API, with support for SVG, Canvas, and WebGL.
+
+Expected results: Feature parity with Dojo 1 GFX to draw native vector graphics with a simplified API. Tests and documentation.
+
+Knowledge prerequisite: JavaScript, ES6, TypeScript, SVG, Canvas, WebGL
+
+Skill level: medium to expert
+
+IRC channel: #dojo on Freenode
+
+Mentors: TBD, [Dylan Schiemann](@dylans)
+
+## [Dojo 2](https://github.com/dojo/meta) a11y
+
+Brief explanation: Work on accessibility support for Dojo 2 widget library
+
+Expected results: Clean API for adding a11y to widgets, as well as a11y support for widgets completed by end of summer. Tests and documentation.
+
+Knowledge prerequisite: JavaScript, ES6, TypeScript, ARIA spec.
+
+Skill level: medium to expert
+
+IRC channel: #dojo on Freenode
+
+Mentors: TBD, [Dylan Schiemann](@dylans)
+
+## [Dojo 2](https://github.com/dojo/meta) cryptography library
+
+Brief explanation: Work on crypto library for Dojo 2, based on details at https://drive.google.com/open?id=1c6LM02gzoXVVPNb4yqKOZc1cMop1wnQGOVYGyJMUxLA&authuser=0
+
+Expected results: Add support for standard crypto APIs needed for modern web application development. Needs to support both WebCrypto and Node.js's crypto implementation.
+
+Knowledge prerequisite: JavaScript, ES6, TypeScript, some familiarity with crypto APIs, strong math background.
+
+Skill level: expert
+
+IRC channel: #dojo on Freenode
+
+Mentors: [Kitson Kelly](@kitsonk), [Dylan Schiemann](@dylans)
+
+
+## Improve [Intern](https://github.com/theintern/intern)'s cli
+
+Brief explanation: Improve the command line interface for Intern, initial ideas at https://github.com/theintern/intern/issues/536#issuecomment-181959775
+
+Expected results: Efficient and well-tested CLI to improve testing.
+
+Knowledge prerequisite: JavaScript, ES6, TypeScript, testing, CLI
+
+Skill level: medium
+
+IRC channel: #intern on Freenode
+
+Mentors: [Jason Cheatham](@jason0x43), [Dylan Schiemann](@dylans)
+
+
+## Work on Selenium WebDriver instances (ChromeDriver, SafariDriver, FirefoxDriver, etc.) to fix a number of known defects that currently break automated functional testing.
+
+Brief explanation: There are many known defects with Selenium WebDriver instances. Work with various drivers to fix the defects against the spec.
+
+Expected results: Selenium WebDriver instances will work closer to the defined specification, making functional testing better for all projects and test frameworks.
+
+Knowledge prerequisite: Java, C, testing
+
+Skill level: expert
+
+IRC channel: #intern on Freenode
+
+Mentors: [Jason Cheatham](@jason0x43), [Dylan Schiemann](@dylans)
+
+
+## Create a sandbox interface for all [Intern](https://github.com/theintern/intern) tests
+
+Brief explanation: Create a clean window for each test suite that is run, as defined in https://github.com/theintern/intern/issues/6
+
+Expected results: A clean way to ensure that all unit and functional tests may optionally be run in a clean window context, to reduce the chance of test suite side effects.
+
+Knowledge prerequisite: JavaScript, ES6, TypeScript, browser APIs, WebDriver.
+
+Skill level: expert
+
+IRC channel: #intern on Freenode
+
+Mentors: [Jason Cheatham](@jason0x43), [Dylan Schiemann](@dylans)
+
+
+## Refactor the [lo-dash](http://lodash.com/) CLI
+
+Brief explanation: Refactor lodash-cli from a monolithic architecture to a modular architecture
+
+[lodash Gitter](https://gitter.im/lodash/lodash)
+
+Mentors: [John-David Dalton](@jdalton)
+
 --
 
 # Blue Sky proposals
