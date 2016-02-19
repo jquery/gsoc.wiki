@@ -26,6 +26,40 @@ Mailing list or IRC channel: `#jquery-ui` on freenode
 
 Mentors: [Alexander Schmitz](https://github.com/arschmitz), [Jörn Zaefferer](https://github.com/jzaefferer)
 
+## [jQuery Mobile](https://jquerymobile.com/) - Bug Hunt
+
+Brief explanation: jQuery Mobile currently has a large backlog of un-triaged, unfixed, or stale issues. We are looking for someone to take ownership of the issue tracker and clean up its current state. This person will need to be comfortable working with a large diverse group of people both part of the team and community members. Candidates should be comfortable with
+* Use of GitHub issue tracker
+* Responding to community members who have opened bugs
+* Diagnosing and reproducing bug reports
+* Fixing basic JS and CSS issues
+* Working both independently and with a team
+
+Expected results: Reduce the jQuery Mobile issue back log to a manageable state ( < 100 open issues ) and label and organize remaining issues.
+
+Knowledge prerequisite:
+HTML, JS, CSS
+
+Skill level: novice - medium
+
+Mailing list or IRC channel: `#jquery-ui` on freenode
+
+Mentors: [Alexander Schmitz](https://github.com/arschmitz), [Jörn Zaefferer](https://github.com/jzaefferer)
+
+## [jQuery Mobile](http://jquerymobile.com) - Update touch gestures to use Hammer.js
+
+Brief explanation: Currently jQuery Mobile uses its own custom set of gesture events. We would like to switch to using the more robust Hammer.js library for gesture event support. This task is to update the library to depend on Hammer.js and to remove all use of our custom events and replace them with Hammer.js events.
+
+Expected results: All custom touch events replaced with Hammer.js equivalent. 
+
+Knowledge prerequisite: JavaScript
+
+Skill level: medium
+
+IRC channel: #jqueryui-dev
+
+Mentors: [Gabriel Schulhof](https://github.com/)), [Alexander Schmitz](https://github.com/arschmitz))
+
 ## [jQuery UI](http://jqueryui.com) - Native select button
 
 Brief explanation: jQuery UI has a custom selectmenu widget. We would like to add support for native select with styled button. This will be mostly useful on mobile devices where the soft keyboard select may be more user friendly especially with long lists. jQuery Mobile does something similar to this now.
