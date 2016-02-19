@@ -294,9 +294,9 @@ IRC channel: #intern on Freenode
 Mentors: [Jason Cheatham](@jason0x43), [Dylan Schiemann](@dylans)
 
 
-## Work on Selenium WebDriver instances (ChromeDriver, SafariDriver, FirefoxDriver, etc.) to fix a number of known defects that currently break automated functional testing.
+## Improve Selenium WebDriver instances
 
-Brief explanation: There are many known defects with Selenium WebDriver instances. Work with various drivers to fix the defects against the spec.
+Brief explanation: There are many known defects with Selenium WebDriver  (ChromeDriver, SafariDriver, FirefoxDriver, etc.) instances. Work with various drivers to fix the defects against the spec. that currently break or limit automated functional testing.
 
 Expected results: Selenium WebDriver instances will work closer to the defined specification, making functional testing better for all projects and test frameworks.
 
