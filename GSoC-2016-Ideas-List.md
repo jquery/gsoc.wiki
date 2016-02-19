@@ -206,6 +206,7 @@ Skill level: Medium
 Mailing list or IRC channel: [Hammer.js on Slack](https://hammerjs.herokuapp.com/) or hammerjs.irc.slack.com on irc
 
 Mentors: [Chris Thoburn](https://github.com/runspired), [Alexander Schmitz](https://github.com/arschmitz)
+
 --
 
 # Blue Sky proposals
