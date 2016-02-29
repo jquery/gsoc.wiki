@@ -275,7 +275,7 @@ Skill level: medium to expert
 
 IRC channel: #dojo on Freenode
 
-Mentors: TBD, [Dylan Schiemann](@dylans)
+Mentors: [Karl Tiedt](@ktiedt), [Dylan Schiemann](@dylans)
 
 ## [Dojo 2](https://github.com/dojo/meta) cryptography library
 
@@ -289,7 +289,7 @@ Skill level: expert
 
 IRC channel: #dojo on Freenode
 
-Mentors: [Kitson Kelly](@kitsonk), [Dylan Schiemann](@dylans)
+Mentors: [Kitson Kelly](@kitsonk), [Karl Tiedt](@ktiedt), [Dylan Schiemann](@dylans)
 
 
 ## Improve [Intern](https://github.com/theintern/intern)'s cli
