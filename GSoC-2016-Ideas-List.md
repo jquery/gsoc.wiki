@@ -52,7 +52,7 @@ Skill level: medium
 
 IRC channel: #jqueryui-dev
 
-Mentors: [Gabriel Schulhof](https://github.com/)), [Alexander Schmitz](https://github.com/arschmitz))
+Mentors: [Gabriel Schulhof](https://github.com/), [Alexander Schmitz](https://github.com/arschmitz)
 
 ## [jQuery UI](http://jqueryui.com) - Native select button
 
