@@ -233,7 +233,7 @@ Skill level: medium to expert
 
 IRC channel: #dojo on Freenode
 
-Mentors: [Mangala Sadhu Sangeet Singh Khalsa](https://github.com/msssk), [Dylan Schiemann](@dylans)
+Mentors: [Mangala Sadhu Sangeet Singh Khalsa](https://github.com/msssk), [Dylan Schiemann](https://github.com/dylans)
 
 ## Implement [Dojo 2](https://github.com/dojo/meta) build system
 
@@ -247,7 +247,7 @@ Skill level: medium to expert
 
 IRC channel: #dojo on Freenode
 
-Mentors: [Kitson Kelly](@kitsonk), [Dylan Schiemann](@dylans)
+Mentors: [Kitson Kelly](https://github.com/kitsonk), [Dylan Schiemann](https://github.com/dylans)
 
 ## Implement [Dojo 2](https://github.com/dojo/meta) GFX
 
@@ -261,7 +261,7 @@ Skill level: medium to expert
 
 IRC channel: #dojo on Freenode
 
-Mentors: TBD, [Dylan Schiemann](@dylans)
+Mentors: TBD, [Dylan Schiemann](https://github.com/dylans)
 
 ## [Dojo 2](https://github.com/dojo/meta) a11y
 
@@ -275,7 +275,7 @@ Skill level: medium to expert
 
 IRC channel: #dojo on Freenode
 
-Mentors: [Karl Tiedt](@ktiedt), [Dylan Schiemann](@dylans)
+Mentors: [Karl Tiedt](https://github.com/ktiedt), [Dylan Schiemann](https://github.com/dylans)
 
 ## [Dojo 2](https://github.com/dojo/meta) cryptography library
 
@@ -289,7 +289,7 @@ Skill level: expert
 
 IRC channel: #dojo on Freenode
 
-Mentors: [Kitson Kelly](@kitsonk), [Karl Tiedt](@ktiedt), [Dylan Schiemann](@dylans)
+Mentors: [Kitson Kelly](https://github.com/kitsonk), [Karl Tiedt](https://github.com/ktiedt), [Dylan Schiemann](https://github.com/dylans)
 
 
 ## Improve [Intern](https://github.com/theintern/intern)'s cli
@@ -304,7 +304,7 @@ Skill level: medium
 
 IRC channel: #intern on Freenode
 
-Mentors: [Jason Cheatham](@jason0x43), [Dylan Schiemann](@dylans)
+Mentors: [Jason Cheatham](https://github.com/jason0x43), [Dylan Schiemann](https://github.com/dylans)
 
 
 ## Improve Selenium WebDriver instances
@@ -319,7 +319,7 @@ Skill level: expert
 
 IRC channel: #intern on Freenode
 
-Mentors: [Jason Cheatham](@jason0x43), [Dylan Schiemann](@dylans)
+Mentors: [Jason Cheatham](https://github.com/jason0x43), [Dylan Schiemann](https://github.com/dylans)
 
 
 ## Create a sandbox interface for all [Intern](https://github.com/theintern/intern) tests
@@ -334,7 +334,7 @@ Skill level: expert
 
 IRC channel: #intern on Freenode
 
-Mentors: [Jason Cheatham](@jason0x43), [Dylan Schiemann](@dylans)
+Mentors: [Jason Cheatham](https://github.com/jason0x43), [Dylan Schiemann](https://github.com/dylans)
 
 
 ## Refactor the [lo-dash](http://lodash.com/) CLI
@@ -343,7 +343,7 @@ Brief explanation: Refactor lodash-cli from a monolithic architecture to a modul
 
 [lodash Gitter](https://gitter.im/lodash/lodash)
 
-Mentors: [John-David Dalton](@jdalton)
+Mentors: [John-David Dalton](https://github.com/jdalton)
 
 --
 
