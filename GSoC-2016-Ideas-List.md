@@ -66,7 +66,7 @@ Skill level: Medium
 
 Mailing list or IRC channel: `#jquery-ui` on freenode
 
-Mentors: [Alexander Schmitz](https://github.com/arschmitz), 
+Mentors: [Alexander Schmitz](https://github.com/arschmitz)
 
 ## [PEP](https://github.com/jquery/pep) - W3C test suite
 
