@@ -6,112 +6,6 @@ If you're an interested student, [check out our Getting Started page](https://gi
 
 These are grouped by project, then sorted by required skill level.
 
-## [jQuery Mobile](https://jquerymobile.com/) - Bug Hunt
-
-Brief explanation: jQuery Mobile currently has a large backlog of un-triaged, unfixed, or stale issues. We are looking for someone to take ownership of the issue tracker and clean up its current state. This person will need to be comfortable working with a large diverse group of people both part of the team and community members. Candidates should be comfortable with
-* Use of GitHub issue tracker
-* Responding to community members who have opened bugs
-* Diagnosing and reproducing bug reports
-* Fixing basic JS and CSS issues
-* Working both independently and with a team
-
-Expected results: Reduce the jQuery Mobile issue back log to a manageable state ( < 100 open issues ) and label and organize remaining issues.
-
-Knowledge prerequisite:
-HTML, JS, CSS
-
-Skill level: novice - medium
-
-Mailing list or IRC channel: `#jquery-ui` on freenode
-
-Mentors: [Alexander Schmitz](https://github.com/arschmitz), [Jörn Zaefferer](https://github.com/jzaefferer)
-
-## [jQuery Mobile](http://jquerymobile.com) - Prototype JavaScript transition module
-
-Brief explanation: Currently the library uses CSS transitions and animations. These have been found to be a less than ideal solution, compared to JavaScript based animations, for the libraries needs. Prototype a new transition module using JavaScript based animations, based on jQuery's animation module.
-
-Expected results: A new JavaScript based transition module.
-
-Knowledge prerequisite: JavaScript (timers, animations), CSS, HTML, basic understanding of performance testing
-
-Skill level: medium to high
-
-IRC channel: #jqueryui-dev
-
-Mentors: [Alexander Schmitz](https://github.com/arschmitz), [Jörn Zaefferer](https://github.com/jzaefferer)
-
-## [jQuery Mobile](http://jquerymobile.com) - Update touch gestures to use Hammer.js
-
-Brief explanation: Currently jQuery Mobile uses its own custom set of gesture events. We would like to switch to using the more robust Hammer.js library for gesture event support. This task is to update the library to depend on Hammer.js and to remove all use of our custom events and replace them with Hammer.js events.
-
-Expected results: All custom touch events replaced with Hammer.js equivalent. 
-
-Knowledge prerequisite: JavaScript
-
-Skill level: medium
-
-IRC channel: #jqueryui-dev
-
-Mentors: [Gabriel Schulhof](https://github.com/), [Alexander Schmitz](https://github.com/arschmitz)
-
-## [jQuery UI](http://jqueryui.com) - Native select button
-
-Brief explanation: jQuery UI has a custom selectmenu widget. We would like to add support for native select with styled button. This will be mostly useful on mobile devices where the soft keyboard select may be more user friendly especially with long lists. jQuery Mobile does something similar to this now.
-
-Expected results:
-Implement a native version of the selectmenu with a custom button. 
-Knowledge prerequisite: JS, CSS, HTML, Knowledge of accessibility tools like screen readers a plus
-
-Skill level: Medium
-
-Mailing list or IRC channel: `#jquery-ui` on freenode
-
-Mentors: [Alexander Schmitz](https://github.com/arschmitz)
-
-## [PEP](https://github.com/jquery/pep) - W3C test suite
-
-Brief explanation: PEP is a polyfill for the W3C pointer events spec. to ensure the polyfill is complete we would like to run against the official W3C test suite as part of our CI. This task to to finish hooking these tests into our test suite which automates the manual W3C tests via webdriver.
-
-Expected results: 100% test coverage for the W3C pointer events test suite
-
-Knowledge prerequisite: JS, testing, Knowledge of webdriver, Pointer events, touch events a plus
-
-Skill level: medium - high
-
-Mailing list or IRC channel: `#pep` on freenode
-
-Mentors: 
-
-## [QUnit](http://qunitjs.com/) - Standard reporter interface
-
-Brief explanation: We want to provide a reporter interface that we can share with other testing tools like Jasmine and Mocha, to make it easier for integration tools - like Karma, browserstack-runner, grunt plugins - to hook into QUnit and other tools. Anyone writing a new JavaScript testing tool should be encouraged to provide the same interface, making it more reasonable to support these tools. [QUnit issue #531](https://github.com/jquery/qunit/issues/531) has more details. The [js-reporters](https://github.com/js-reporters/js-reporters) repo contains a draft specifiction as well as adapters for various frameworks. This requires communication with the QUnit team, as well as the maintainers and contributors of other open-source projects. 
-
-Expected results: Implementing the js-reporters specification in QUnit, figuring out the missing details along the way. And at least one pull requests to use that interface (with the existing adapters) in integration tools like [Karma](https://github.com/karma-runner/karma) or [browserstack-runner](https://github.com/browserstack/browserstack-runner/). Gaining contributors to the js-reporters project will be a big plus.
-
-Getting started: This was a GSoC 2015 project, and while there was good progress, its not done. In addition to the overview above, the [accepted proposal from last year](https://gist.github.com/jzaefferer/f551d372a1539284d376) should be a good reference. Otherwise, the js-reporters repository itself is your best resource. You should you look at the existing README (especially the [draft proposal](https://github.com/js-reporters/js-reporters#draft-proposal)), the [existing code](https://github.com/js-reporters/js-reporters/tree/master/lib) (mostly adapters) and all the [open issues and pull requests](https://github.com/js-reporters/js-reporters).
-
-Knowledge prerequisite: JavaScript, unit testing, GitHub
-
-Skill level: medium
-
-IRC channel: #jquery-dev on Freenode
-
-Mentors: [Jörn Zaefferer](https://github.com/jzaefferer), [Leo Balter](https://github.com/leobalter)
-
-## [commitplease](https://github.com/jzaefferer/commitplease) - Support various commit message formats presets
-
-Brief explanation: Commitplease is a tool used in various jQuery Foundation projects (and elsewhere) to validate git commit message as the git user enters them on the command line. This leads to consistent commit messages, which helps with debugging and automatically generating changelogs. The current version of commitplease allows some customizations, but not enough to support for example the [Angular commit message format](https://github.com/angular/angular.js/blob/master/CONTRIBUTING.md#commit). The goal of this is to extend commitplease to support that format and others, as presets, similar to how [jscs](http://jscs.info/) uses presets. Related issues should be addressed along the way.
-
-Expected results: An implementation of the Angular commit message format in the existing commitplease validator module (addressing issue [#43](https://github.com/jzaefferer/commitplease/issues/43). Adoption of that new feature in a few projects, like angular itself.
-
-Knowledge prerequisite: JavaScript, node.js, communicating and collaborating with open-source projects
-
-Skill level: medium
-
-Mailing list or IRC channel: #jquery-dev
-
-Mentors: Mentors: [Jörn Zaefferer](https://github.com/jzaefferer), [Alexander Schmitz](https://github.com/arschmitz)
-
 ## [Chassis](http://css-chassis.com/) - Framework benchmark tests
 
 Brief explanation: Chassis in an effort to be the best of breed CSS framework based not only on standards and modern principles but an emphasis on performance wants to create a set of benchmarks that can be run on different components from a variety of existing css frameworks to measure rendering performance. This will help us to identify key performance bottlenecks in other frameworks and avoid them. We have a POC for this already but it needs to be made to better represent the indicators we are looking for and be set up in a reusable stable environment.
@@ -168,6 +62,51 @@ IRC channel: #css-chassis on Freenode
 
 Mentors: [Rohit Mulange](https://github.com/geekman-rohit), [Sarah Frisk](https://github.com/sfrisk)
 
+
+
+## [PEP](https://github.com/jquery/pep) - W3C test suite
+
+Brief explanation: PEP is a polyfill for the W3C pointer events spec. to ensure the polyfill is complete we would like to run against the official W3C test suite as part of our CI. This task to to finish hooking these tests into our test suite which automates the manual W3C tests via webdriver.
+
+Expected results: 100% test coverage for the W3C pointer events test suite
+
+Knowledge prerequisite: JS, testing, Knowledge of webdriver, Pointer events, touch events a plus
+
+Skill level: medium - high
+
+Mailing list or IRC channel: `#pep` on freenode
+
+Mentors: 
+
+## [QUnit](http://qunitjs.com/) - Standard reporter interface
+
+Brief explanation: We want to provide a reporter interface that we can share with other testing tools like Jasmine and Mocha, to make it easier for integration tools - like Karma, browserstack-runner, grunt plugins - to hook into QUnit and other tools. Anyone writing a new JavaScript testing tool should be encouraged to provide the same interface, making it more reasonable to support these tools. [QUnit issue #531](https://github.com/jquery/qunit/issues/531) has more details. The [js-reporters](https://github.com/js-reporters/js-reporters) repo contains a draft specifiction as well as adapters for various frameworks. This requires communication with the QUnit team, as well as the maintainers and contributors of other open-source projects. 
+
+Expected results: Implementing the js-reporters specification in QUnit, figuring out the missing details along the way. And at least one pull requests to use that interface (with the existing adapters) in integration tools like [Karma](https://github.com/karma-runner/karma) or [browserstack-runner](https://github.com/browserstack/browserstack-runner/). Gaining contributors to the js-reporters project will be a big plus.
+
+Getting started: This was a GSoC 2015 project, and while there was good progress, its not done. In addition to the overview above, the [accepted proposal from last year](https://gist.github.com/jzaefferer/f551d372a1539284d376) should be a good reference. Otherwise, the js-reporters repository itself is your best resource. You should you look at the existing README (especially the [draft proposal](https://github.com/js-reporters/js-reporters#draft-proposal)), the [existing code](https://github.com/js-reporters/js-reporters/tree/master/lib) (mostly adapters) and all the [open issues and pull requests](https://github.com/js-reporters/js-reporters).
+
+Knowledge prerequisite: JavaScript, unit testing, GitHub
+
+Skill level: medium
+
+IRC channel: #jquery-dev on Freenode
+
+Mentors: [Jörn Zaefferer](https://github.com/jzaefferer), [Leo Balter](https://github.com/leobalter)
+
+## [commitplease](https://github.com/jzaefferer/commitplease) - Support various commit message formats presets
+
+Brief explanation: Commitplease is a tool used in various jQuery Foundation projects (and elsewhere) to validate git commit message as the git user enters them on the command line. This leads to consistent commit messages, which helps with debugging and automatically generating changelogs. The current version of commitplease allows some customizations, but not enough to support for example the [Angular commit message format](https://github.com/angular/angular.js/blob/master/CONTRIBUTING.md#commit). The goal of this is to extend commitplease to support that format and others, as presets, similar to how [jscs](http://jscs.info/) uses presets. Related issues should be addressed along the way.
+
+Expected results: An implementation of the Angular commit message format in the existing commitplease validator module (addressing issue [#43](https://github.com/jzaefferer/commitplease/issues/43). Adoption of that new feature in a few projects, like angular itself.
+
+Knowledge prerequisite: JavaScript, node.js, communicating and collaborating with open-source projects
+
+Skill level: medium
+
+Mailing list or IRC channel: #jquery-dev
+
+Mentors: Mentors: [Jörn Zaefferer](https://github.com/jzaefferer), [Alexander Schmitz](https://github.com/arschmitz)
 
 ## [jQuery Learning Center](http://learn.jquery.com/) - Interactive tutorials for learn and other sites
 
@@ -347,31 +286,64 @@ Brief explanation: Refactor lodash-cli from a monolithic architecture to a modul
 
 Mentors: [John-David Dalton](https://github.com/jdalton)
 
---
+## [jQuery Mobile](https://jquerymobile.com/) - Bug Hunt
 
-# Blue Sky proposals
+Brief explanation: jQuery Mobile currently has a large backlog of un-triaged, unfixed, or stale issues. We are looking for someone to take ownership of the issue tracker and clean up its current state. This person will need to be comfortable working with a large diverse group of people both part of the team and community members. Candidates should be comfortable with
+* Use of GitHub issue tracker
+* Responding to community members who have opened bugs
+* Diagnosing and reproducing bug reports
+* Fixing basic JS and CSS issues
+* Working both independently and with a team
 
-We invite students to propose their own ideas. These need to fit into the scope of an existing [jQuery Foundation project](https://jquery.org/projects/). If you're not sure if something fits or not, [find us on IRC](http://irc.jquery.org/) and we can discuss your idea. When you have something to propose, use the following template.
-
-## [project]
-
-Brief explanation:
-
-Expected results:
+Expected results: Reduce the jQuery Mobile issue back log to a manageable state ( < 100 open issues ) and label and organize remaining issues.
 
 Knowledge prerequisite:
+HTML, JS, CSS
 
-Skill level: (novice, medium, high)
+Skill level: novice - medium
 
-Mailing list or IRC channel:
+Mailing list or IRC channel: `#jquery-ui` on freenode
 
-Mentors:
+Mentors: [Alexander Schmitz](https://github.com/arschmitz), [Jörn Zaefferer](https://github.com/jzaefferer)
 
-When adding an idea to this section, please try to include the following data:
-* if the application is not widely known, a description of what it does and where its code lives
-* a brief explanation
-* the expected results
-* pre-requisites for working on your project
-* if applicable, links to more information or discussions
-* mailing list or IRC channel for your application/library/module
-* your name and email address for contact (if you're willing to be a mentor)
+## [jQuery Mobile](http://jquerymobile.com) - Prototype JavaScript transition module
+
+Brief explanation: Currently the library uses CSS transitions and animations. These have been found to be a less than ideal solution, compared to JavaScript based animations, for the libraries needs. Prototype a new transition module using JavaScript based animations, based on jQuery's animation module.
+
+Expected results: A new JavaScript based transition module.
+
+Knowledge prerequisite: JavaScript (timers, animations), CSS, HTML, basic understanding of performance testing
+
+Skill level: medium to high
+
+IRC channel: #jqueryui-dev
+
+Mentors: [Alexander Schmitz](https://github.com/arschmitz), [Jörn Zaefferer](https://github.com/jzaefferer)
+
+## [jQuery Mobile](http://jquerymobile.com) - Update touch gestures to use Hammer.js
+
+Brief explanation: Currently jQuery Mobile uses its own custom set of gesture events. We would like to switch to using the more robust Hammer.js library for gesture event support. This task is to update the library to depend on Hammer.js and to remove all use of our custom events and replace them with Hammer.js events.
+
+Expected results: All custom touch events replaced with Hammer.js equivalent. 
+
+Knowledge prerequisite: JavaScript
+
+Skill level: medium
+
+IRC channel: #jqueryui-dev
+
+Mentors: [Gabriel Schulhof](https://github.com/), [Alexander Schmitz](https://github.com/arschmitz)
+
+## [jQuery UI](http://jqueryui.com) - Native select button
+
+Brief explanation: jQuery UI has a custom selectmenu widget. We would like to add support for native select with styled button. This will be mostly useful on mobile devices where the soft keyboard select may be more user friendly especially with long lists. jQuery Mobile does something similar to this now.
+
+Expected results:
+Implement a native version of the selectmenu with a custom button. 
+Knowledge prerequisite: JS, CSS, HTML, Knowledge of accessibility tools like screen readers a plus
+
+Skill level: Medium
+
+Mailing list or IRC channel: `#jquery-ui` on freenode
+
+Mentors: [Alexander Schmitz](https://github.com/arschmitz)
