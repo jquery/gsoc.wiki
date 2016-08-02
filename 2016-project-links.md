@@ -2,4 +2,4 @@ In 2016, students need to submit a URL for their project for the final evaluatio
 
 * Alexander Lisianoy, commitplease: http://all3fox.github.io/2016/07/25/google-summer-of-code.html
 * Florentin Simion, js-reporters: https://flore7seven.wordpress.com/2016/07/16/first-blog-post/
-* tbc.
+* Arjun Kathuria, Hammer.js: https://gist.github.com/arjunkathuria/6b92f8ac5f34a10e001ab30defe05e68
