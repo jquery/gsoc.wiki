@@ -4,3 +4,4 @@ In 2016, students need to submit a URL for their project for the final evaluatio
 * Florentin Simion, js-reporters: https://flore7seven.wordpress.com/2016/07/16/first-blog-post/
 * Arjun Kathuria, Hammer.js: https://gist.github.com/arjunkathuria/6b92f8ac5f34a10e001ab30defe05e68
 * Amanpreet Singh, jQuery Mobile: https://apsdehal.in/blog/gsoc-16-highlights
+* Nash Vail, Chassis: https://gist.github.com/nashvail/46949066c64578246f79c6b8356427ae
