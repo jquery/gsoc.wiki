@@ -5,5 +5,5 @@ In 2016, students need to submit a URL for their project for the final evaluatio
 * Arjun Kathuria, Hammer.js: https://gist.github.com/arjunkathuria/6b92f8ac5f34a10e001ab30defe05e68
 * Amanpreet Singh, jQuery Mobile: https://apsdehal.in/blog/gsoc-16-highlights
 * Nash Vail, Chassis: https://gist.github.com/nashvail/46949066c64578246f79c6b8356427ae
-* Connor Cartwright, jQuery Content:  https://github.com/ConnorCartwright/jquery-q-and-a-wp and https://github.com/ConnorCartwright/jquery-q-and-a-node
+* Connor Cartwright, jQuery Content:  https://gist.github.com/ConnorCartwright/8fb408fbe4d18ac76530c207e5ebf191 
 * Koki Takahashi, Intern: https://github.com/theintern/intern/pull/656
